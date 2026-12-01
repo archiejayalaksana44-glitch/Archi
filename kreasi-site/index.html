@@ -1,0 +1,1621 @@
+<title>KREASI Studio v16</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="KREASI Studio turns your Instagram into more chats and orders for small businesses in Bandung: reels and posts, comment-to-WhatsApp leads and websites, with a monthly report in chats and orders. Free 20-minute consult.">
+<meta name="theme-color" content="#050608">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&family=Sora:wght@800&display=swap">
+<script>
+(function(){var ok=["home","content","process","pricing","guarantee","terms","privacy"],v=(location.hash||"").slice(1),d=document.documentElement;d.classList.add("js");d.setAttribute("data-view",ok.indexOf(v)>-1?v:"home");})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"KREASI Studio","description":"Instagram content, comment-to-WhatsApp leads and websites for small businesses in Bandung, plus student founders and personal brands.","url":"https://kreasistudio.online/","areaServed":{"@type":"City","name":"Bandung"},"address":{"@type":"PostalAddress","addressLocality":"Bandung","addressRegion":"Jawa Barat","addressCountry":"ID"},"telephone":"+6282319390715","founder":{"@type":"Person","name":"Alexander Archi"},"sameAs":["https://www.instagram.com/kreasistudioofficial/","https://www.tiktok.com/@kreasistudioofficial","https://lynk.id/kreasi_studio"],"slogan":"More chats and orders from your Instagram, every month."}</script>
+<style>
+/* Layout: slim sticky header; one view on screen at a time (hash routes); 72rem shell;
+   legal views use a sticky contents column beside a 46rem reading column.
+   Look: KREASI house style. Glowing white line art on near-black, one signal yellow, Poppins,
+   with IBM Plex Mono for the small all-caps labels, counters and tags the reels use. */
+:root{
+  --ink:#050608; --ink-2:#0B0D11; --ink-3:#13161C;
+  --line:#21252D; --line-2:#2F343E;
+  --fog:#EDEEF2; --fog-2:#B3B7C1; --fog-3:#80858F;
+  --sun:#FFC531; --sun-hi:#FFD45C; --sun-ink:#050608; --sun-soft:rgba(255,197,49,.10);
+  --glow:rgba(237,238,242,.30);
+  --f-body:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-logo:"Sora","Poppins",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --r-s:10px; --r-m:16px; --r-l:22px; --shell:72rem;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--ink);scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{margin:0;background:var(--ink);color:var(--fog);font:400 1rem/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:60}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3{font-weight:600;text-wrap:balance;letter-spacing:-.02em}
+em.y{font-style:normal;color:var(--sun)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:8px}
+::selection{background:var(--sun);color:var(--sun-ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:80;background:var(--sun);color:var(--sun-ink);padding:.6rem 1rem;border-radius:var(--r-s);transform:translateY(-200%)}
+.skip:focus{transform:none}
+.wrap{width:100%;max-width:var(--shell);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media(min-width:720px){.wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* views */
+.js .view{display:none}
+.js[data-view="home"] #v-home,.js[data-view="content"] #v-content,.js[data-view="process"] #v-process,
+.js[data-view="pricing"] #v-pricing,.js[data-view="guarantee"] #v-guarantee,.js[data-view="terms"] #v-terms,
+.js[data-view="privacy"] #v-privacy{display:block}
+
+/* type */
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font:500 .74rem/1.2 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--fog-3)}
+.eyebrow::before{content:"";width:7px;height:7px;background:var(--sun);border-radius:2px}
+.display{font-size:clamp(2.3rem,5.4vw,4.3rem);line-height:1.03;letter-spacing:-.035em;max-width:17ch}
+.h2{font-size:clamp(1.8rem,3.5vw,2.75rem);line-height:1.08;margin-top:1rem;max-width:22ch}
+.lead{margin-top:1.1rem;max-width:58ch;font-size:1.06rem;color:var(--fog-2)}
+.mono{font-family:var(--f-mono)}
+.tag{display:inline-flex;align-items:center;font:500 .68rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fog-2);border:1px solid var(--line-2);border-radius:6px;padding:.32rem .45rem}
+.tag-sun{color:var(--sun);border-color:rgba(255,197,49,.5)}
+.sec{padding-block:clamp(4rem,9vw,6.5rem);border-top:1px solid var(--line)}
+.sec-head{display:grid;gap:0}
+.note{margin-top:1.5rem;font-size:.86rem;color:var(--fog-3);max-width:70ch}
+.textlink{color:var(--fog);text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:4px;text-decoration-thickness:1.5px}
+.textlink:hover{color:var(--sun)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.75rem 1.25rem;border-radius:999px;border:1px solid var(--line-2);font-size:.94rem;font-weight:500;line-height:1.2;color:var(--fog);transition:background-color .2s,border-color .2s,color .2s;text-align:center}
+.btn:hover{border-color:var(--fog-3)}
+.btn-sun{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+.btn-sun:hover{background:var(--sun-hi);border-color:var(--sun-hi)}
+.btn-sm{min-height:40px;padding:.55rem 1rem;font-size:.88rem}
+.btn .ic{width:18px;height:18px}
+.btn.is-soon{opacity:.55;cursor:not-allowed}
+.btn.is-soon:hover{border-color:var(--line-2)}
+.row{display:flex;flex-wrap:wrap;gap:.75rem}
+.tab{min-height:40px;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line-2);font-size:.9rem;color:var(--fog-2);transition:background-color .2s,color .2s,border-color .2s}
+.tab:hover{color:var(--fog);border-color:var(--fog-3)}
+.tab[aria-pressed="true"]{background:var(--fog);color:var(--ink);border-color:var(--fog)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(5,6,8,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{display:inline-flex;align-items:center;gap:.6rem;font-weight:600;font-size:1.02rem;letter-spacing:-.01em}
+.logo b{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--sun);color:var(--sun-ink);font:800 1.05rem/1 var(--f-logo)}
+.logo em{font-style:normal;font-weight:400;color:var(--fog-3)}
+.top-r{display:flex;align-items:center;gap:.75rem}
+.nav{display:flex;align-items:center;gap:1.6rem}
+.nav a{font-size:.9rem;color:var(--fog-2);transition:color .2s}
+.nav a:hover{color:var(--fog)}
+.nav a[aria-current="page"]{color:var(--fog);text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:2px;text-underline-offset:9px}
+.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line-2);border-radius:12px;place-items:center}
+@media(max-width:940px){
+  .menu-btn{display:grid}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:.25rem max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px))}
+  .nav.open{display:flex}
+  .nav a{padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav a[aria-current="page"]{text-decoration:none;color:var(--sun)}
+}
+@media(max-width:420px){.top .btn-sm{padding:.55rem .8rem}}
+
+/* hero */
+.hero{display:grid;gap:3rem;align-items:center;padding-block:clamp(3rem,7vw,5.5rem) clamp(3.5rem,7vw,5.5rem)}
+@media(min-width:980px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+.status{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.55rem;font:500 .74rem/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fog-2);border:1px solid var(--line-2);border-radius:999px;padding:.55rem .95rem;margin-bottom:1.6rem}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 4px var(--sun-soft);animation:pulse 2.4s ease-in-out infinite}
+.status span{color:var(--sun)}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,197,49,0)}}
+.ticks{display:flex;flex-wrap:wrap;gap:.55rem 1.4rem;margin-top:1.6rem;font-size:.88rem;color:var(--fog-2)}
+.ticks li{display:inline-flex;align-items:center;gap:.45rem}
+.ticks .ic{width:16px;height:16px;color:var(--sun)}
+.hero .row{margin-top:2rem}
+.art{display:block;width:100%;height:auto;max-width:100%;overflow:visible;filter:drop-shadow(0 0 5px var(--glow))}
+.art .ln{fill:none;stroke:var(--fog);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.art .dim{fill:none;stroke:var(--fog-3);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.art .flow{fill:none;stroke:var(--fog-3);stroke-width:1.4;stroke-dasharray:3 7;stroke-linecap:round}
+.art .sunln{fill:none;stroke:var(--sun);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.art .drop{fill:var(--fog);stroke:none}
+.art text{fill:var(--fog);font-family:var(--f-mono)}
+.art .t-body{font-family:var(--f-body)}
+.art .lbl{fill:var(--fog-3);font-size:11px;letter-spacing:.12em}
+.art .sun{fill:var(--sun)}
+.hero-figure{position:relative;max-width:560px;margin-inline:auto;width:100%}
+.hero-figure figcaption{margin-top:.9rem;font:500 .72rem/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fog-3);text-align:center}
+
+/* leaks */
+.diagram{margin-top:2.5rem;overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2);padding:1.5rem 1.25rem}
+.diagram .art{min-width:720px}
+.leaks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:2rem 1.5rem;margin-top:2.5rem}
+.leak{border-top:1px solid var(--line-2);padding-top:1.25rem;display:grid;gap:.55rem;align-content:start}
+.leak h3{font-size:1.15rem}
+.leak p{color:var(--fog-2);font-size:.95rem}
+.leak .fix{font-size:.86rem;color:var(--fog-3)}
+.leak .fix b{color:var(--fog);font-weight:500}
+
+/* systems */
+.systems{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;margin-top:2.5rem}
+.sys{display:flex;flex-direction:column;gap:.9rem;border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2);padding:1.75rem}
+.sys .sysn{font:500 .74rem/1.2 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sun)}
+.sys h3{font-size:1.45rem;line-height:1.15}
+.sys .fixes{color:var(--fog-2);font-size:.95rem}
+.checklist{display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;font-size:.92rem;color:var(--fog-2)}
+.checklist .ic{width:17px;height:17px;margin-top:.22rem;color:var(--sun)}
+.sys .from{margin-top:auto;padding-top:1rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.sys .from b{font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
+.sys .from small{font:400 .78rem var(--f-mono);color:var(--fog-3)}
+.alsofor{margin-top:2rem;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;color:var(--fog-3);font-size:.92rem}
+
+/* promises */
+.promises{display:grid;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr));column-gap:2rem;margin-top:2.5rem}
+.pr{border-top:1px solid var(--line-2);padding-block:1.4rem 1.6rem;display:grid;gap:.35rem;align-content:start}
+.pr .v{font-size:2.5rem;font-weight:600;line-height:1;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.pr .v small{font:500 .74rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sun);margin-left:.4rem;vertical-align:.55em}
+.pr b{font-weight:500;margin-top:.4rem}
+.pr p{font-size:.9rem;color:var(--fog-2)}
+.pr .miss{margin-top:.35rem;font:500 .7rem/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--fog-3)}
+.pr .miss span{color:var(--sun)}
+
+/* proof */
+.concepts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr));gap:1rem;margin-top:2.5rem}
+.concept{border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2);padding:1.5rem;display:flex;flex-direction:column;gap:.8rem}
+.concept .art{max-width:170px;margin:0 auto .5rem}
+.concept h3{font-size:1.1rem}
+.concept p{font-size:.9rem;color:var(--fog-2)}
+.concept .tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.owncheck{margin-top:1rem;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.owncheck > div{border:1px dashed var(--line-2);border-radius:var(--r-l);padding:1.5rem;display:grid;gap:.6rem;align-content:start}
+.owncheck h3{font-size:1.1rem}
+.owncheck p{font-size:.92rem;color:var(--fog-2)}
+
+/* founder + faq */
+.founder{display:grid;gap:2rem;align-items:start}
+@media(min-width:900px){.founder{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4rem}}
+.founder p{color:var(--fog-2);margin-top:1rem;max-width:60ch}
+.founder .facts{display:grid;gap:0;border-top:1px solid var(--line-2)}
+.founder .facts div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;padding-block:.9rem;border-bottom:1px solid var(--line)}
+.founder .facts dt{font:500 .72rem/1.6 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fog-3)}
+.founder .facts dd{margin:0;font-size:.95rem}
+.faqwrap{display:grid;gap:2rem}
+@media(min-width:900px){.faqwrap{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4rem}}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.15rem;font-size:1.05rem;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:50%;font:400 1rem/1 var(--f-mono);color:var(--fog-2)}
+.faq details[open] summary::after{content:"−";background:var(--sun);color:var(--sun-ink);border-color:var(--sun)}
+.faq details p{padding-bottom:1.2rem;color:var(--fog-2);max-width:62ch}
+
+/* consult band (every view) */
+.consult{border-top:1px solid var(--line);background:var(--ink-2);padding-block:clamp(4rem,8vw,6rem)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin-top:2.5rem}
+.opt{display:flex;flex-direction:column;gap:.8rem;border:1px solid var(--line-2);border-radius:var(--r-l);background:var(--ink);padding:1.6rem}
+.opt h3{font-size:1.15rem;display:flex;align-items:center;gap:.6rem}
+.opt h3 .ic{color:var(--sun)}
+.opt p{font-size:.92rem;color:var(--fog-2)}
+.opt .btns{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem;padding-top:.5rem}
+.telrow{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.tel{font:500 1.2rem/1.2 var(--f-mono);letter-spacing:.02em;user-select:all;-webkit-user-select:all}
+.copybtn{display:inline-flex;align-items:center;gap:.35rem;font:500 .72rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fog-2);border:1px solid var(--line-2);border-radius:8px;padding:.45rem .6rem}
+.copybtn:hover{color:var(--fog);border-color:var(--fog-3)}
+.copybtn .ic{width:14px;height:14px}
+.callsteps{margin-top:2rem;display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));counter-reset:cs}
+.callsteps li{counter-increment:cs;display:flex;gap:.8rem;font-size:.92rem;color:var(--fog-2)}
+.callsteps li::before{content:counter(cs);flex:none;width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:50%;font:500 .75rem/1 var(--f-mono);color:var(--sun)}
+
+/* page head */
+.phead{padding-block:clamp(3rem,7vw,5rem) clamp(2rem,4vw,3rem)}
+.phead .display{font-size:clamp(2.1rem,4.6vw,3.6rem);max-width:20ch;margin-top:1rem}
+
+/* content view */
+.make{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem;margin-top:2.5rem}
+.mk{border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2);padding:1.6rem;display:grid;gap:.7rem;align-content:start}
+.mk .icbox{width:44px;height:44px;border-radius:12px;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--fog)}
+.mk .icbox .ic{width:22px;height:22px}
+.mk h3{font-size:1.15rem}
+.mk p{font-size:.93rem;color:var(--fog-2)}
+.mk .spec{font:400 .74rem/1.6 var(--f-mono);letter-spacing:.04em;color:var(--fog-3);text-transform:uppercase}
+.steps{margin-top:2.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));gap:0;border-top:1px solid var(--line-2)}
+.steps li{padding:1.3rem 1.2rem 1.4rem 0;display:grid;gap:.4rem;align-content:start;border-bottom:1px solid var(--line)}
+.steps .n{font:500 .74rem var(--f-mono);color:var(--sun);letter-spacing:.1em}
+.steps b{font-weight:600;font-size:1.05rem}
+.steps p{font-size:.88rem;color:var(--fog-2)}
+.steps .who{font:500 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fog-3)}
+.eight{margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:.2rem 2rem;counter-reset:e}
+.eight li{counter-increment:e;display:flex;gap:.9rem;padding-block:.85rem;border-bottom:1px solid var(--line);color:var(--fog-2);font-size:.95rem}
+.eight li::before{content:counter(e,decimal-leading-zero);font:500 .78rem/1.9 var(--f-mono);color:var(--sun);flex:none}
+.split{display:grid;gap:2rem}
+@media(min-width:900px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem}}
+.ai-list{display:grid;gap:.8rem;margin-top:1.5rem}
+.ai-list li{display:flex;gap:.7rem;color:var(--fog-2)}
+.ai-list .ic{color:var(--sun);margin-top:.2rem;width:18px;height:18px}
+
+/* tables */
+.tbl{margin-top:2rem;overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2)}
+.tbl table{width:100%;border-collapse:collapse;min-width:600px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:.95rem 1.1rem;border-bottom:1px solid var(--line);font-size:.92rem}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font:500 .7rem/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fog-3);background:var(--ink-3)}
+.tbl td{color:var(--fog-2)}
+.tbl td:first-child{color:var(--fog);font-weight:500}
+.tbl td.us{color:var(--fog)}
+.tbl td .ic{width:16px;height:16px;color:var(--sun);vertical-align:-3px;margin-right:.35rem}
+.tbl .num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* process view */
+.timeline{margin-top:2.5rem;border-top:1px solid var(--line-2)}
+.timeline li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.25rem;padding-block:1.35rem;border-bottom:1px solid var(--line)}
+@media(max-width:560px){.timeline li{grid-template-columns:1fr;gap:.35rem}}
+.timeline .when{font:500 .76rem/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sun)}
+.timeline h3{font-size:1.1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.timeline p{color:var(--fog-2);font-size:.95rem;margin-top:.3rem;max-width:62ch}
+.chip{font:500 .66rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line-2);border-radius:999px;padding:.3rem .55rem;color:var(--fog-2)}
+.chip.you{color:var(--sun);border-color:rgba(255,197,49,.45)}
+.duty{margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.duty li{border:1px solid var(--line);border-radius:var(--r-m);padding:1.25rem;display:grid;gap:.35rem;background:var(--ink-2)}
+.duty b{font-weight:500}
+.duty span{font-size:.9rem;color:var(--fog-2)}
+
+/* pricing */
+.segbar{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.goals{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:1.25rem}
+.goals > span{font:500 .72rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fog-3);margin-right:.25rem}
+.goals .tab{min-height:36px;font-size:.85rem}
+.studentnote{margin-top:1rem;font-size:.88rem;color:var(--fog-3)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;margin-top:1.75rem;align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2);padding:1.75rem;transition:border-color .25s,box-shadow .25s}
+.plan.is-pick{border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun)}
+.plan .badge{display:none;align-self:flex-start;margin-bottom:.9rem;font:500 .66rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;background:var(--sun);color:var(--sun-ink);border-radius:999px;padding:.4rem .65rem}
+.plan.is-pick .badge{display:inline-flex}
+.plan .sysn{font:500 .72rem/1.2 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sun)}
+.plan h3{font-size:1.5rem;margin-top:.45rem}
+.plan .for{margin-top:.35rem;font-size:.92rem;color:var(--fog-2);min-height:2.9em}
+.price{margin-top:1.3rem;font-size:2.15rem;font-weight:600;letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums}
+.price s{display:block;font-size:.95rem;font-weight:400;letter-spacing:0;color:var(--fog-3)}
+.price small{font:400 .78rem var(--f-mono);letter-spacing:.04em;color:var(--fog-3);margin-left:.35rem}
+.deal{align-self:flex-start;margin-top:.8rem}
+.plan .checklist{margin-top:1.4rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+.promise{margin-top:1.3rem;border-left:2px solid var(--sun);padding-left:.85rem;font-size:.88rem;color:var(--fog-2)}
+.promise b{color:var(--fog);font-weight:500}
+.plan .btns{margin-top:auto;padding-top:1.5rem;display:grid;gap:.5rem}
+.plan .btns .btn{width:100%}
+.addon{margin-top:1rem;border:1px dashed var(--line-2);border-radius:var(--r-l);padding:1.4rem 1.6rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.addon h3{font-size:1.1rem}
+.addon p{font-size:.9rem;color:var(--fog-2);max-width:60ch}
+.addon .price{margin:0;font-size:1.4rem}
+.includes{margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:.75rem 2rem}
+.includes li{display:flex;gap:.65rem;padding-block:.75rem;border-bottom:1px solid var(--line);color:var(--fog-2);font-size:.95rem}
+.includes .ic{color:var(--sun);margin-top:.2rem;width:17px;height:17px}
+
+/* guarantee */
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin-top:1rem}
+.gc{border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2);padding:1.75rem;display:grid;gap:.6rem;align-content:start}
+.gc .v{font-size:3rem;font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--fog)}
+.gc .v small{font:500 .78rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sun);margin-left:.35rem}
+.gc h3{font-size:1.15rem;margin-top:.4rem}
+.gc p{color:var(--fog-2);font-size:.94rem}
+.calc{margin-top:2rem;border:1px solid var(--line-2);border-radius:var(--r-l);padding:1.5rem 1.6rem;background:var(--ink);display:grid;gap:1rem}
+.calc .rows{display:grid;gap:0;font-family:var(--f-mono);font-size:.88rem}
+.calc .rows div{display:flex;justify-content:space-between;gap:1rem;padding-block:.55rem;border-bottom:1px dashed var(--line-2);color:var(--fog-2)}
+.calc .rows div:last-child{border-bottom:0;color:var(--fog)}
+.calc .rows b{font-weight:500;color:var(--fog);font-variant-numeric:tabular-nums}
+.calc .rows .hl b{color:var(--sun)}
+.fair{margin-top:1.25rem;display:grid;gap:.6rem}
+.fair li{display:flex;gap:.7rem;color:var(--fog-2);font-size:.95rem}
+.fair .ic{color:var(--fog-3);width:17px;height:17px;margin-top:.22rem}
+
+/* legal */
+.draft{display:flex;gap:.8rem;align-items:flex-start;border:1px dashed var(--sun);background:var(--sun-soft);border-radius:var(--r-m);padding:1rem 1.2rem;font-size:.9rem;color:var(--fog);margin-top:1.5rem;max-width:72ch}
+.draft .ic{color:var(--sun);margin-top:.15rem}
+mark.todo{background:transparent;color:var(--sun);border:1px dashed rgba(255,197,49,.7);border-radius:6px;padding:0 .3rem}
+.legal{display:grid;gap:2.5rem;padding-bottom:clamp(4rem,8vw,6rem)}
+@media(min-width:1000px){.legal{grid-template-columns:14.5rem minmax(0,46rem);gap:4rem}}
+.toc{align-self:start}
+@media(min-width:1000px){.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 90px)}}
+.toc p{font:500 .7rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fog-3);margin-bottom:.6rem}
+.toc ol{display:grid;gap:.1rem;border-left:1px solid var(--line)}
+.toc button{display:block;width:100%;text-align:left;padding:.32rem 0 .32rem .9rem;font-size:.84rem;color:var(--fog-2);line-height:1.4}
+.toc button:hover{color:var(--sun)}
+@media(max-width:999px){.toc ol{grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}}
+.summary{border:1px solid var(--line-2);border-radius:var(--r-l);background:var(--ink-2);padding:1.5rem 1.6rem}
+.summary h2{font-size:1.1rem}
+.summary ul{display:grid;gap:.5rem;margin-top:.9rem}
+.summary li{display:flex;gap:.6rem;color:var(--fog-2);font-size:.93rem}
+.summary .ic{color:var(--sun);width:16px;height:16px;margin-top:.25rem}
+.doc{counter-reset:art}
+.doc .meta{font:400 .78rem/1.7 var(--f-mono);color:var(--fog-3);margin-top:2rem}
+.doc section{counter-increment:art;padding-top:2.25rem}
+.doc h2{font-size:1.25rem;line-height:1.3;margin-bottom:.9rem;scroll-margin-top:96px}
+.doc h2 .pn{display:block;font:500 .72rem/1.6 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fog-3);margin-bottom:.2rem}
+.doc p,.doc li{color:var(--fog-2);font-size:.97rem}
+.doc p + p{margin-top:.7rem}
+.doc strong{color:var(--fog);font-weight:500}
+.doc ol.cl{counter-reset:cl;display:grid;gap:.7rem}
+.doc ol.cl > li{counter-increment:cl;position:relative;padding-left:2.7rem}
+.doc ol.cl > li::before{content:counter(art) "." counter(cl);position:absolute;left:0;top:0;font:500 .8rem/1.95 var(--f-mono);color:var(--fog-3)}
+.doc ul.dots{display:grid;gap:.4rem;margin-top:.5rem}
+.doc ul.dots li{position:relative;padding-left:1.1rem}
+.doc ul.dots li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--fog-3)}
+.doc .tbl{margin-top:1rem}
+.doc .tbl table{min-width:640px}
+.doc .tbl td,.doc .tbl th{font-size:.88rem}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding-block:3.5rem 2.5rem}
+.foot-grid{display:grid;gap:2.5rem 2rem;grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr))}
+.foot .blurb{font-size:.9rem;color:var(--fog-2);margin-top:1rem;max-width:30ch}
+.foot h4{font:500 .7rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fog-3);margin-bottom:.9rem;font-weight:500}
+.foot li{margin-bottom:.55rem;font-size:.9rem}
+.foot li a{color:var(--fog-2)}
+.foot li a:hover{color:var(--fog)}
+.foot .hours{font-size:.84rem;color:var(--fog-3)}
+.legal-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 2rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);font:400 .76rem/1.6 var(--f-mono);color:var(--fog-3)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);transform:translate(-50%,16px);opacity:0;visibility:hidden;background:var(--fog);color:var(--ink);font:500 .85rem/1 var(--f-body);padding:.8rem 1.1rem;border-radius:999px;z-index:90;transition:transform .3s,opacity .3s,visibility .3s}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-reel" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M10 8.8l5.2 3.2-5.2 3.2z"/></symbol>
+  <symbol id="i-carousel" viewBox="0 0 24 24"><rect x="6.5" y="4" width="11" height="16" rx="2"/><path d="M3 7v10M21 7v10"/></symbol>
+  <symbol id="i-caption" viewBox="0 0 24 24"><path d="M4 6h16M4 11h16M4 16h10"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="KREASI Studio, home"><b aria-hidden="true">K</b><span>KREASI <em>Studio</em></span></a>
+    <div class="top-r">
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#content" data-nav>Content creation</a>
+        <a href="#process" data-nav>How we work</a>
+        <a href="#pricing" data-nav>Pricing</a>
+        <a href="#guarantee" data-nav>Guarantee</a>
+      </nav>
+      <button class="btn btn-sun btn-sm" type="button" data-go="consult">Free consult</button>
+      <button class="menu-btn" type="button" id="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg class="ic"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- =================== HOME =================== -->
+<div class="view" id="v-home">
+  <div class="wrap hero">
+    <div>
+      <p class="status"><i aria-hidden="true"></i>Opening 14 Dec 2026 · Bandung <span data-countdown></span></p>
+      <h1 class="display">More <em class="y">chats and orders</em> from your Instagram, every month.</h1>
+      <p class="lead">We plan, make and post your reels, turn comments into WhatsApp chats, and report the numbers that pay your bills. Built for cafés, food brands, skincare and local shops in Bandung.</p>
+      <div class="row">
+        <button class="btn btn-sun" type="button" data-go="consult">Book a free 20-min consult <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <a class="btn" href="#pricing">See prices</a>
+      </div>
+      <ul class="ticks">
+        <li><svg class="ic"><use href="#i-check"/></svg>Free consult, no hard sell</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>No passwords, ever</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Month to month, stop any time</li>
+      </ul>
+    </div>
+    <figure class="hero-figure">
+      <svg class="art" id="order-path" viewBox="0 0 560 440" role="img" aria-labelledby="op-t">
+        <title id="op-t">How a post turns into an order: a customer comments HARGA on your post, gets a WhatsApp chat with your prices, and places an order.</title>
+        <g class="ln">
+          <rect x="24" y="16" width="216" height="408" rx="30"/>
+          <path d="M110 32h44"/>
+          <circle cx="58" cy="62" r="12"/>
+          <path d="M78 58h72M78 68h44"/>
+          <rect x="44" y="88" width="176" height="152" rx="10"/>
+          <path d="M66 136l14-20h104l14 20"/>
+          <path d="M66 136q8.25 11 16.5 0q8.25 11 16.5 0q8.25 11 16.5 0q8.25 11 16.5 0q8.25 11 16.5 0q8.25 11 16.5 0q8.25 11 16.5 0q8.25 11 16.5 0"/>
+          <path d="M74 142v82M190 142v82"/>
+          <rect x="116" y="176" width="32" height="48" rx="2"/>
+          <rect x="84" y="160" width="22" height="22" rx="2"/>
+          <rect x="158" y="160" width="22" height="22" rx="2"/>
+          <path d="M54 224h156"/>
+          <path d="M50 262c0-6 8-8 10-2c2-6 10-4 10 2c0 6-10 12-10 12s-10-6-10-12z"/>
+          <path d="M86 254h18a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5h-3a4 4 0 0 1-4-4v-8a4 4 0 0 1 4-4z"/>
+          <path d="M48 294h150M48 306h100"/>
+          <rect x="44" y="330" width="176" height="44" rx="22"/>
+          <circle cx="68" cy="352" r="10"/>
+          <path d="M318 56h200a18 18 0 0 1 18 18v104a18 18 0 0 1-18 18H340l-22 18v-18a18 18 0 0 1-18-18V74a18 18 0 0 1 18-18z"/>
+          <circle cx="324" cy="82" r="10"/>
+          <path d="M342 78h60M342 88h36"/>
+          <path d="M340 246h168v130l-14-8-14 8-14-8-14 8-14-8-14 8-14-8-14 8-14-8-14 8-14-8-14 8z"/>
+        </g>
+        <path class="dim" d="M356 286h136M356 338h136" stroke-dasharray="2 5"/>
+        <path class="flow" d="M222 352C264 352 280 262 318 220C340 200 420 206 424 244"/>
+        <text class="lbl" x="56" y="106">01 POST</text>
+        <text class="lbl" x="44" y="322">02 COMMENT</text>
+        <text class="lbl" x="300" y="44">03 CHAT</text>
+        <text class="lbl" x="340" y="236">04 ORDER</text>
+        <text class="sun" x="86" y="357" font-size="15" font-weight="500">HARGA?</text>
+        <text class="t-body" x="318" y="114" font-size="13">Halo kak! Ini daftar harganya:</text>
+        <text x="318" y="136" font-size="11.5">Kopi susu</text><text x="518" y="136" font-size="11.5" text-anchor="end">Rp22.000</text>
+        <text x="318" y="154" font-size="11.5">Croissant</text><text x="518" y="154" font-size="11.5" text-anchor="end">Rp18.000</text>
+        <rect class="sunln" x="318" y="164" width="112" height="20" rx="10"/>
+        <text class="sun" x="374" y="178" font-size="9.5" text-anchor="middle" letter-spacing=".08em">ORDER VIA WA</text>
+        <text x="356" y="274" font-size="12" font-weight="500">ORDER #014</text>
+        <rect class="ln" x="440" y="262" width="56" height="16" rx="4"/>
+        <text x="468" y="274" font-size="8.5" text-anchor="middle" letter-spacing=".1em">EXAMPLE</text>
+        <text x="356" y="308" font-size="11">Kopi susu x2</text><text x="492" y="308" font-size="11" text-anchor="end">Rp44.000</text>
+        <text x="356" y="326" font-size="11">Croissant x1</text><text x="492" y="326" font-size="11" text-anchor="end">Rp18.000</text>
+        <text x="356" y="358" font-size="12" font-weight="500">TOTAL</text><text class="sun" x="492" y="358" font-size="12" font-weight="500" text-anchor="end">Rp62.000</text>
+        <circle class="sun" r="5"><animateMotion dur="3.6s" repeatCount="indefinite" path="M222 352C264 352 280 262 318 220C340 200 420 206 424 244"/></circle>
+      </svg>
+      <figcaption>Post → comment → chat → order · example shop</figcaption>
+    </figure>
+  </div>
+
+  <section class="sec" aria-labelledby="leaks-h">
+    <div class="wrap">
+      <p class="eyebrow">Where orders go missing</p>
+      <h2 class="h2" id="leaks-h">Most shops don't need more likes. They need fewer <em class="y">leaks</em>.</h2>
+      <p class="lead">People find your page every day. Somewhere between the post and the payment, most of them drift away. These are the four leaks we see most in Bandung shops.</p>
+      <div class="diagram">
+        <svg class="art" viewBox="0 0 960 240" role="img" aria-labelledby="lk-t">
+          <title id="lk-t">A pipe from visitors to orders with four holes: no price, slow reply, no order link, promo-only posts.</title>
+          <g class="ln">
+            <rect x="40" y="88" width="40" height="72" rx="8"/><path d="M54 98h12"/>
+            <path d="M92 124h20"/>
+            <path d="M120 104H820M120 104v40M820 104v40"/>
+            <path d="M120 144H236M264 144H396M424 144H556M584 144H716M744 144H820"/>
+            <path d="M250 90v10M410 90v10M570 90v10M730 90v10"/>
+          </g>
+          <path class="dim" d="M170 116l8 8-8 8M330 116l8 8-8 8M490 116l8 8-8 8M650 116l8 8-8 8M790 116l8 8-8 8"/>
+          <g>
+            <path class="drop" d="M250 154c-5 7-5 12 0 12s5-5 0-12z"/><path class="drop" d="M250 182c-4 6-4 10 0 10s4-4 0-10z" opacity=".6"/>
+            <path class="drop" d="M410 154c-5 7-5 12 0 12s5-5 0-12z"/><path class="drop" d="M410 182c-4 6-4 10 0 10s4-4 0-10z" opacity=".6"/>
+            <path class="drop" d="M570 154c-5 7-5 12 0 12s5-5 0-12z"/><path class="drop" d="M570 182c-4 6-4 10 0 10s4-4 0-10z" opacity=".6"/>
+            <path class="drop" d="M730 154c-5 7-5 12 0 12s5-5 0-12z"/><path class="drop" d="M730 182c-4 6-4 10 0 10s4-4 0-10z" opacity=".6"/>
+          </g>
+          <path class="dim" d="M232 214h36M392 214h36M552 214h36M712 214h36"/>
+          <path class="sunln" d="M836 118h48l-5 46h-38zM848 118c0-14 24-14 24 0"/>
+          <path class="dim" d="M824 124h6"/>
+          <g font-size="13" text-anchor="middle" letter-spacing=".1em">
+            <text x="60" y="186" class="lbl" font-size="12">VISITORS</text>
+            <text x="250" y="80">NO PRICE</text>
+            <text x="410" y="80">SLOW REPLY</text>
+            <text x="570" y="80">NO ORDER LINK</text>
+            <text x="730" y="80">PROMO-ONLY POSTS</text>
+            <text x="860" y="190" class="sun">ORDERS</text>
+          </g>
+        </svg>
+      </div>
+      <div class="leaks">
+        <article class="leak"><span class="tag">Leak 1 · No price</span><h3>"How much?" goes unanswered.</h3><p>If the price isn't on the post or the page, many buyers won't ask. They scroll on.</p><p class="fix"><b>We plug it with</b> prices in captions, carousels and on your page.</p></article>
+        <article class="leak"><span class="tag">Leak 2 · Slow reply</span><h3>"Cek DM" is a wait, not a reply.</h3><p>A customer who messages at 11 pm and hears back tomorrow has often ordered somewhere else.</p><p class="fix"><b>We plug it with</b> instant comment-to-DM replies carrying your prices and WhatsApp link.</p></article>
+        <article class="leak"><span class="tag">Leak 3 · No order link</span><h3>Interested, but where do I order?</h3><p>No WhatsApp button, no link in bio, no menu. The easiest next step is to leave.</p><p class="fix"><b>We plug it with</b> one clear way to order in every post, and a page with the button on the first screen.</p></article>
+        <article class="leak"><span class="tag">Leak 4 · Promo-only</span><h3>Posting only when there's a discount.</h3><p>It teaches followers to ignore you until the next sale, and to wait for it.</p><p class="fix"><b>We plug it with</b> a weekly plan of useful, recognisable posts between offers.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sys-h">
+    <div class="wrap">
+      <p class="eyebrow">What we build</p>
+      <h2 class="h2" id="sys-h">Three systems, one job: <em class="y">orders</em>.</h2>
+      <p class="lead">Each plan is a system that plugs a leak, with a fixed number of pieces every month and a report that shows what they brought in.</p>
+      <div class="systems">
+        <article class="sys">
+          <p class="sysn">Get-found system</p>
+          <h3>UMKM Starter</h3>
+          <p class="fixes">For shops people can't find, or can't figure out how to order from.</p>
+          <ul class="checklist">
+            <li><svg class="ic"><use href="#i-check"/></svg>8 reels + 8 posts every month</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>How to order, in every post</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Google Maps profile text, ready in week 1</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Monthly report in chats and clicks</li>
+          </ul>
+          <p class="from"><b>Rp2.499.000</b><small>/ month · launch price</small></p>
+        </article>
+        <article class="sys">
+          <p class="sysn">Lead-catcher system</p>
+          <h3>UMKM Growth</h3>
+          <p class="fixes">For shops with comments and DMs that never turn into orders.</p>
+          <ul class="checklist">
+            <li><svg class="ic"><use href="#i-check"/></svg>12–15 reels + 12–15 posts every month</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Comment HARGA, get prices and a WhatsApp link instantly</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Every lead logged, weekly</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Come-back messages for past customers</li>
+          </ul>
+          <p class="from"><b>Rp4.999.000</b><small>/ month · launch price</small></p>
+        </article>
+        <article class="sys">
+          <p class="sysn">Order system</p>
+          <h3>Website Build</h3>
+          <p class="fixes">For shops where people want to buy, but the page shows no price and no button.</p>
+          <ul class="checklist">
+            <li><svg class="ic"><use href="#i-check"/></svg>Fast mobile landing page</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Prices and a WhatsApp button on the first screen</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Live 7 working days after your materials</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Your domain, in your name</li>
+          </ul>
+          <p class="from"><b>from Rp2.999.000</b><small>one-time · launch price</small></p>
+        </article>
+      </div>
+      <div class="alsofor">
+        <span>Student founder or personal brand?</span>
+        <a class="btn btn-sm" href="#pricing" data-seg-link="student">Student plans</a>
+        <a class="btn btn-sm" href="#pricing" data-seg-link="creator">Creator plans</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="pr-h">
+    <div class="wrap">
+      <p class="eyebrow">Our promises, in numbers</p>
+      <h2 class="h2" id="pr-h">Every promise has a number. Most have a <em class="y">refund</em> behind them.</h2>
+      <p class="lead">You should know what happens, by when, and what you get if we miss it.</p>
+      <div class="promises">
+        <div class="pr"><p class="v">1<small>hour</small></p><b>Reply on WhatsApp</b><p>Mon–Sat, 09.00–18.00 WIB. Messages after hours get a reply within 1 hour of opening.</p></div>
+        <div class="pr"><p class="v">24<small>hours</small></p><b>From payment to first message</b><p>We message you to book your 20-minute kickoff call.</p></div>
+        <div class="pr"><p class="v">5<small>working days</small></p><b>Your first content plan</b><p>Counted from complete onboarding.</p><p class="miss">If we're late: <span>1 extra reel, free</span></p></div>
+        <div class="pr"><p class="v">100<small>%</small></p><b>Of the pieces in your plan</b><p>Every month, on the dates we agree.</p><p class="miss">Missing a piece: <span>pro-rata refund</span></p></div>
+        <div class="pr"><p class="v">2<small>revisions</small></p><b>Per piece, included</b><p>Nothing goes live without your OK.</p></div>
+        <div class="pr"><p class="v">Mon<small>12:00</small></p><b>Weekly WhatsApp update</b><p>What went live, one quick win, and next week's drafts.</p></div>
+        <div class="pr"><p class="v">3<small>rd</small></p><b>Monthly report, by the 3rd</b><p>Chats, clicks, leads and orders against your starting point.</p></div>
+        <div class="pr"><p class="v">0<small>passwords</small></p><b>Partner access only</b><p>You stay the owner and can remove us any time.</p></div>
+      </div>
+      <p class="note">Full rules: <a class="textlink" href="#guarantee">cashback guarantee</a> and <a class="textlink" href="#process">how a month runs</a>.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="proof-h">
+    <div class="wrap">
+      <p class="eyebrow">Proof</p>
+      <h2 class="h2" id="proof-h">We open on 14 December. We won't show you <em class="y">fake</em> clients.</h2>
+      <p class="lead">There are no client results yet, and we won't invent any. Here is what you can check before you pay.</p>
+      <div class="concepts">
+        <article class="concept">
+          <svg class="art" viewBox="0 0 200 360" role="img" aria-label="Concept phone page for a coffee shop: menu with prices and an order via WhatsApp button.">
+            <g class="ln"><rect x="10" y="10" width="180" height="340" rx="24"/><path d="M84 24h32"/><circle cx="34" cy="48" r="8"/><path d="M48 48h40M152 44h18M152 52h18"/><rect x="26" y="66" width="148" height="86" rx="8"/><path d="M78 98h40v20a14 14 0 0 1-14 14h-12a14 14 0 0 1-14-14z"/><path d="M118 103h6a6 6 0 0 1 0 12h-6"/><path d="M28 192h78M28 216h70M28 240h84"/></g>
+            <path class="dim" d="M90 90c-4-6 4-8 0-14M106 90c-4-6 4-8 0-14"/>
+            <text class="lbl" x="28" y="176" font-size="10">MENU</text>
+            <g font-size="11" text-anchor="end"><text x="172" y="196">22K</text><text x="172" y="220">18K</text><text x="172" y="244">25K</text></g>
+            <rect class="sunln" x="26" y="298" width="148" height="30" rx="15"/><text class="sun" x="100" y="317" font-size="9" text-anchor="middle" letter-spacing=".08em">ORDER VIA WHATSAPP</text>
+          </svg>
+          <div class="tags"><span class="tag tag-sun">Concept</span><span class="tag">Website</span></div>
+          <h3>Coffee shop</h3>
+          <p>Menu, prices and a WhatsApp order button on the first screen, light enough to load fast on a phone.</p>
+        </article>
+        <article class="concept">
+          <svg class="art" viewBox="0 0 200 360" role="img" aria-label="Concept phone page for a skincare brand: one product, three benefits, a price and a check out button.">
+            <g class="ln"><rect x="10" y="10" width="180" height="340" rx="24"/><path d="M84 24h32"/><circle cx="34" cy="48" r="8"/><path d="M48 48h40M152 44h18M152 52h18"/><rect x="80" y="86" width="40" height="70" rx="8"/><rect x="88" y="72" width="24" height="14" rx="3"/><path d="M90 116h20M90 124h14"/><path d="M50 186h96M50 208h84M50 230h90"/></g>
+            <path class="sunln" d="M30 186l4 4 8-8M30 208l4 4 8-8M30 230l4 4 8-8"/>
+            <text class="t-body" x="28" y="272" font-size="17" font-weight="600">Rp129.000</text>
+            <rect class="sunln" x="26" y="298" width="148" height="30" rx="15"/><text class="sun" x="100" y="317" font-size="9" text-anchor="middle" letter-spacing=".08em">CHECK OUT</text>
+          </svg>
+          <div class="tags"><span class="tag tag-sun">Concept</span><span class="tag">Product page</span></div>
+          <h3>Skincare brand</h3>
+          <p>A calm product page with clear benefits, the real price and one place to check out.</p>
+        </article>
+        <article class="concept">
+          <svg class="art" viewBox="0 0 200 360" role="img" aria-label="Concept link-in-bio page for a creator: profile, media kit, latest reel, shop and a work with me button.">
+            <g class="ln"><rect x="10" y="10" width="180" height="340" rx="24"/><path d="M84 24h32"/><circle cx="100" cy="82" r="26"/><circle cx="100" cy="76" r="8"/><path d="M86 98c4-9 24-9 28 0"/><rect x="30" y="152" width="140" height="28" rx="14"/><rect x="30" y="190" width="140" height="28" rx="14"/><rect x="30" y="228" width="140" height="28" rx="14"/></g>
+            <text x="100" y="132" font-size="11" text-anchor="middle">@yourname</text>
+            <g font-size="9" text-anchor="middle" letter-spacing=".1em"><text x="100" y="170">MEDIA KIT</text><text x="100" y="208">LATEST REEL</text><text x="100" y="246">SHOP</text></g>
+            <rect class="sunln" x="30" y="298" width="140" height="30" rx="15"/><text class="sun" x="100" y="317" font-size="9" text-anchor="middle" letter-spacing=".1em">WORK WITH ME</text>
+          </svg>
+          <div class="tags"><span class="tag tag-sun">Concept</span><span class="tag">Link in bio</span></div>
+          <h3>Personal brand</h3>
+          <p>A creator homepage that turns profile visits into collab requests, with one link for everything.</p>
+        </article>
+      </div>
+      <div class="owncheck">
+        <div>
+          <span class="tag">Our own feed</span>
+          <h3>Watch us do it on our own account first.</h3>
+          <p>Every reel and post on our feed is made with the same system you'd get. The numbers we report about our own account are the real ones.</p>
+          <div class="row"><a class="btn btn-sm" href="https://www.instagram.com/kreasistudioofficial/" target="_blank" rel="noopener">Instagram <svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-sm" href="https://www.tiktok.com/@kreasistudioofficial" target="_blank" rel="noopener">TikTok <svg class="ic"><use href="#i-out"/></svg></a></div>
+        </div>
+        <div>
+          <span class="tag">Quality</span>
+          <h3>Every piece passes an 8-point check.</h3>
+          <p>Before you see a draft, it's scored on the first three seconds, readability on mute, and whether it talks about your customer's problem.</p>
+          <div class="row"><a class="btn btn-sm" href="#content">See the checklist</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="who-h">
+    <div class="wrap founder">
+      <div>
+        <p class="eyebrow">Who you talk to</p>
+        <h2 class="h2" id="who-h">One person you can reach, and a system that <em class="y">doesn't forget</em>.</h2>
+        <p>KREASI Studio is run by Alexander Archi, a BINUS @Bandung student. You talk to Alexander on WhatsApp, or face to face in Bandung. The planning, drafting, scheduling and tracking run on a written system, so every week gets the same care.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Bandung, Jawa Barat. Consults in person or online.</dd></div>
+        <div><dt>Working hours</dt><dd>Mon–Sat, 09.00–18.00 WIB</dd></div>
+        <div><dt>Languages</dt><dd>Bahasa Indonesia and English</dd></div>
+        <div><dt>Payments</dt><dd>Lynk: QRIS, bank transfer, e-wallets</dd></div>
+        <div><dt>Contract</dt><dd>Month to month. No minimum term.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="faq-h">
+    <div class="wrap faqwrap">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2 class="h2" id="faq-h">Questions people ask <em class="y">before</em> they start.</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Do you promise followers or sales?</summary><p>No. Nobody can honestly promise those. We promise what we control: the number of pieces, the dates, reply times, and an honest monthly report in chats, clicks, leads and orders.</p></details>
+        <details><summary>Do I have to film anything?</summary><p>Not always. Many reels are animated explainers or built from your product photos. Short phone videos of your products or shop help, and we tell you exactly what to shoot. On creator plans, you film and we script and edit.</p></details>
+        <details><summary>Do you need my Instagram password?</summary><p>Never. You add us as a partner in Meta Business Suite, and you can remove us any time.</p></details>
+        <details><summary>Is there a minimum contract?</summary><p>No. Plans are paid month by month on Lynk. To stop, don't renew. We remind you 3 days before each renewal.</p></details>
+        <details><summary>What if I'm not happy?</summary><p>Within 7 days of your first content plan and first 3 pieces, you can stop and get 50% of your first month back. Missing pieces in any month are refunded pro-rata. <a class="textlink" href="#guarantee">Read the guarantee</a>.</p></details>
+        <details><summary>How fast do you start?</summary><p>Within 24 hours of payment we message you to book a kickoff call. Your first content plan comes within 5 working days of complete onboarding.</p></details>
+        <details><summary>Do you use AI?</summary><p>Yes, to draft, design and animate faster, so you get more pieces for the price. A person checks every piece. We never invent people, reviews or results, and realistic AI visuals or voices are labelled where platform rules require.</p></details>
+        <details><summary>Is a plan worth it for my shop?</summary><p>We'll tell you honestly on the consult. As a rough rule, a plan around Rp2–2,5 juta a month makes most sense when your shop sells about Rp15–20 juta a month. If you're smaller, we'll start you with free quick wins instead.</p></details>
+        <details><summary>Who owns the content?</summary><p>You do, once it's paid for, even if you stop working with us.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- =================== CONTENT CREATION =================== -->
+<div class="view" id="v-content">
+  <div class="wrap phead">
+    <p class="eyebrow">Content creation</p>
+    <h1 class="display">Content that tells people <em class="y">how to order</em>.</h1>
+    <p class="lead">Reels, posts, captions and pages, planned around one question: does this help a customer buy from you? Here's what we make, how we make it, and the check every piece passes.</p>
+  </div>
+
+  <section class="sec" aria-labelledby="mk-h">
+    <div class="wrap">
+      <p class="eyebrow">What we make</p>
+      <h2 class="h2" id="mk-h">Seven things, each with a job.</h2>
+      <div class="make">
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-reel"/></svg></span><h3>Reels</h3><p>25–35 seconds. The point lands in the first 1.5 seconds, and captions sit on screen so it works with the sound off.</p><p class="spec">1080×1920 · A vs B · numbered tips · buyer questions · menu spotlight · behind the counter · myth vs fact</p></article>
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-carousel"/></svg></span><h3>Posts and carousels</h3><p>Images people save and send: price lists, checklists, "which one?" comparisons, and answers to what customers ask you every day.</p><p class="spec">4:5 · your colours and fonts</p></article>
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-caption"/></svg></span><h3>Captions</h3><p>A hook in the first line, how to order in every caption, one call to action, and five hashtags at most.</p><p class="spec">Bahasa Indonesia, English or both</p></article>
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-chat"/></svg></span><h3>Comment-to-lead</h3><p>Someone comments a keyword like HARGA, gets an instant reply and a DM with your prices and WhatsApp link, and lands in your lead log.</p><p class="spec">UMKM Growth · Creator Pro · or as an add-on</p></article>
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-pin"/></svg></span><h3>Google Maps profile</h3><p>Your Google Business Profile text, categories and a publish checklist, so people searching nearby find you.</p><p class="spec">UMKM Starter and up · ready in week 1</p></article>
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-web"/></svg></span><h3>Websites</h3><p>A fast mobile page with prices and a WhatsApp order button on the first screen. The domain stays in your name.</p><p class="spec">Website Build · Website & Orders</p></article>
+        <article class="mk"><span class="icbox"><svg class="ic"><use href="#i-chart"/></svg></span><h3>Monthly report</h3><p>Chats, link clicks, leads and the orders you tell us about, against your starting point. Likes and views come after.</p><p class="spec">Every plan · by the 3rd of each month</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="line-h">
+    <div class="wrap">
+      <p class="eyebrow">How a piece gets made</p>
+      <h2 class="h2" id="line-h">Six steps, and you only <em class="y">have to do two</em>.</h2>
+      <ol class="steps">
+        <li><span class="n">01</span><b>Brief</b><p>You tell us what sells, what's new and what customers keep asking.</p><span class="who">You · 10 min a week</span></li>
+        <li><span class="n">02</span><b>Plan</b><p>We map the month: topics, formats and dates.</p><span class="who">KREASI</span></li>
+        <li><span class="n">03</span><b>Make</b><p>We write, design and edit with your photos, templates in your look, and AI tools.</p><span class="who">KREASI</span></li>
+        <li><span class="n">04</span><b>Check</b><p>Every piece is scored against the 8-point check below before you see it.</p><span class="who">KREASI</span></li>
+        <li><span class="n">05</span><b>Approve</b><p>You approve or ask for changes. Two revisions per piece are included.</p><span class="who">You · within 2 working days</span></li>
+        <li><span class="n">06</span><b>Post and measure</b><p>We schedule it and track what it brings in.</p><span class="who">KREASI</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="eight-h">
+    <div class="wrap">
+      <p class="eyebrow">Quality</p>
+      <h2 class="h2" id="eight-h">The 8-point check every reel passes.</h2>
+      <p class="lead">Most people decide in the first three seconds whether to keep watching. So that's where we check hardest.</p>
+      <ol class="eight">
+        <li>It's moving from the first frame. No slow fade-in, no black screen.</li>
+        <li>The first frame shows something your customer recognises at thumbnail size.</li>
+        <li>The main subject fills at least 40% of the frame.</li>
+        <li>Something happens in the first 3 seconds.</li>
+        <li>The main point lands by 1.6 seconds, in big, readable words.</li>
+        <li>If there's a voice, the first word comes within half a second.</li>
+        <li>It works with the sound off.</li>
+        <li>It's about your customer's problem, not about us or about AI.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="ai-h">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">How we use AI</p>
+        <h2 class="h2" id="ai-h">Faster with AI. Checked by a person.</h2>
+        <ul class="ai-list">
+          <li><svg class="ic"><use href="#i-check"/></svg><span>AI helps us draft, design and animate, which is why you get more pieces for the price.</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>A person checks every piece before you see it.</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>We never invent people, reviews, testimonials or results.</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Realistic AI visuals and voices are labelled where platform rules require.</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Your content uses your colours and fonts. The white line art you see here is our own style.</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow">What to send us</p>
+        <h2 class="h2">Five things, then we take it from there.</h2>
+        <ul class="ai-list">
+          <li><svg class="ic"><use href="#i-dot"/></svg><span>Your logo and brand colours, if you have them. If not, we'll suggest them.</span></li>
+          <li><svg class="ic"><use href="#i-dot"/></svg><span>Photos or short phone videos of your products and shop. We send you a shot list.</span></li>
+          <li><svg class="ic"><use href="#i-dot"/></svg><span>Your prices and how people order today.</span></li>
+          <li><svg class="ic"><use href="#i-dot"/></svg><span>The questions customers ask you most.</span></li>
+          <li><svg class="ic"><use href="#i-dot"/></svg><span>Partner access in Meta Business Suite. No passwords.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="ppp-h">
+    <div class="wrap">
+      <p class="eyebrow">Pieces per plan</p>
+      <h2 class="h2" id="ppp-h">What arrives each month.</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Reels</th><th scope="col">Posts</th><th scope="col">Also included</th></tr></thead>
+          <tbody>
+            <tr><td>UMKM Starter</td><td class="num">8</td><td class="num">8</td><td>Google Maps profile text, how to order in every post</td></tr>
+            <tr><td>UMKM Growth</td><td class="num">12–15</td><td class="num">12–15</td><td>Comment-to-lead, lead log, come-back messages, monthly strategy call</td></tr>
+            <tr><td>Student Quick</td><td class="num">4</td><td class="num">6</td><td>Brand templates, hooks and captions</td></tr>
+            <tr><td>Student Standard</td><td class="num">6 (2 premium)</td><td class="num">8</td><td>Trend hooks, strategy note you can use for SRL</td></tr>
+            <tr><td>Creator Content</td><td class="num">8–12 edits</td><td class="num">–</td><td>Weekly scripts and hooks for videos you film</td></tr>
+            <tr><td>Creator Pro</td><td class="num">8–12 edits</td><td class="num">–</td><td>Plus comment-to-DM, media kit, rate card, monthly brand pitches</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Prices and full details on the <a class="textlink" href="#pricing">pricing page</a>.</p>
+    </div>
+  </section>
+</div>
+
+<!-- =================== HOW WE WORK =================== -->
+<div class="view" id="v-process">
+  <div class="wrap phead">
+    <p class="eyebrow">How we work</p>
+    <h1 class="display">You always know what happens <em class="y">next</em>.</h1>
+    <p class="lead">Every step has a time attached. Here's the path from first chat to first post, how each week and month runs, and what we need from you.</p>
+  </div>
+
+  <section class="sec" aria-labelledby="tl-h">
+    <div class="wrap">
+      <p class="eyebrow">From first chat to first post</p>
+      <h2 class="h2" id="tl-h">Seven steps, each with a deadline.</h2>
+      <ol class="timeline">
+        <li><span class="when">Day 0</span><div><h3>Free consult <span class="chip">20 min</span></h3><p>On WhatsApp, a call, or in person in Bandung. We find the leak that costs you the most orders and recommend one plan, or tell you if we're not the fit.</p></div></li>
+        <li><span class="when">When ready</span><div><h3>Pay on Lynk <span class="chip you">You</span></h3><p>QRIS, bank transfer or e-wallet. You get the link for exactly the plan we agreed on.</p></div></li>
+        <li><span class="when">10 minutes</span><div><h3>Onboarding form <span class="chip you">You</span></h3><p>Your business, goals, customers and brand files, plus "I agree" to the service agreement.</p></div></li>
+        <li><span class="when">Within 24 h</span><div><h3>We message you on WhatsApp <span class="chip">KREASI</span></h3><p>To confirm everything and book your kickoff call.</p></div></li>
+        <li><span class="when">Kickoff</span><div><h3>Kickoff call <span class="chip">20 min</span></h3><p>We agree the content direction and write down your starting numbers: followers, chats a week, orders a week. Every report compares against these.</p></div></li>
+        <li><span class="when">≤ 5 working days</span><div><h3>First content plan <span class="chip">KREASI</span></h3><p>Topics, hooks and dates for the month, counted from complete onboarding. Late? You get 1 extra reel, free.</p></div></li>
+        <li><span class="when">After your OK</span><div><h3>First posts go live <span class="chip">KREASI</span></h3><p>Scheduled at the times your audience is most active. Nothing posts without your approval.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="wk-h">
+    <div class="wrap">
+      <p class="eyebrow">Every week and month</p>
+      <h2 class="h2" id="wk-h">A rhythm you can plan around.</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th scope="col">When (WIB)</th><th scope="col">What happens</th><th scope="col">Who</th></tr></thead>
+          <tbody>
+            <tr><td>Sunday</td><td>Next week's drafts are prepared and checked.</td><td>KREASI</td></tr>
+            <tr><td>Monday, by 12:00</td><td>One WhatsApp: last week's results, a quick win you can do yourself, and the new drafts with an approval link.</td><td>KREASI</td></tr>
+            <tr><td>Within 2 working days</td><td>You approve, or ask for changes on specific pieces.</td><td>You</td></tr>
+            <tr><td>After approval</td><td>Approved pieces are scheduled. Revisions come back for a second look.</td><td>KREASI</td></tr>
+            <tr><td>By the 3rd</td><td>Monthly report: chats, clicks, leads and orders against your starting point, plus next month's plan.</td><td>KREASI</td></tr>
+            <tr><td>The 15th</td><td>Mid-month pace check: are we on track for every piece in your plan?</td><td>KREASI</td></tr>
+            <tr><td>3 days before renewal</td><td>A reminder on WhatsApp, with the Lynk link. No auto-charge.</td><td>KREASI</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="prm-h">
+    <div class="wrap">
+      <p class="eyebrow">Our delivery promises</p>
+      <h2 class="h2" id="prm-h">What we promise, and what you get if we miss it.</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th scope="col">Promise</th><th scope="col">What it means</th><th scope="col">If we miss it</th></tr></thead>
+          <tbody>
+            <tr><td>Reply in 1 hour</td><td>Mon–Sat 09.00–18.00 WIB. After-hours messages get a reply within 1 hour of opening.</td><td>Tell us. It's logged and counts against us in your monthly report.</td></tr>
+            <tr><td>First plan in 5 working days</td><td>Counted from complete onboarding: paid, form filled, materials sent, partner access given.</td><td class="us"><svg class="ic"><use href="#i-shield"/></svg>1 extra reel, free</td></tr>
+            <tr><td>Every piece in your plan</td><td>The full monthly count, on the dates we agree.</td><td class="us"><svg class="ic"><use href="#i-shield"/></svg>Pro-rata refund per missing piece, or twice its value as credit</td></tr>
+            <tr><td>First month worth it</td><td>Judge us on your first plan and first 3 pieces.</td><td class="us"><svg class="ic"><use href="#i-shield"/></svg>Stop within 7 days and get 50% back</td></tr>
+            <tr><td>2 revisions per piece</td><td>Changes to the same draft: text, colours, order, cuts.</td><td>A third round is agreed with you first. Never charged by surprise.</td></tr>
+            <tr><td>Weekly update by Monday 12:00</td><td>One message, not ten.</td><td>Tell us. It counts against us in your monthly report.</td></tr>
+            <tr><td>Report by the 3rd</td><td>Real numbers only. "?" if a number isn't available, never a guess.</td><td>Tell us. It counts against us in your monthly report.</td></tr>
+            <tr><td>Website live in 7 working days</td><td>Website Build, counted from complete materials. Website & Orders: live by day 14.</td><td>Your next month of Website Care is free. <mark class="todo">Proposal: confirm</mark></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="duty-h">
+    <div class="wrap">
+      <p class="eyebrow">Your side of the deal</p>
+      <h2 class="h2" id="duty-h">Four things that keep everything on time.</h2>
+      <ul class="duty">
+        <li><b>Materials within 3 working days</b><span>Photos, prices and files we ask for. Our deadlines pause while we wait.</span></li>
+        <li><b>Feedback within 2 working days</b><span>Approve or comment on drafts. Unapproved pieces don't go live.</span></li>
+        <li><b>Accurate information</b><span>Prices, promos and product claims (halal, BPOM, skincare benefits) are yours to confirm.</span></li>
+        <li><b>Partner access</b><span>Through Meta Business Suite and Google. You can remove it any time.</span></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<!-- =================== PRICING =================== -->
+<div class="view" id="v-pricing">
+  <div class="wrap phead">
+    <p class="eyebrow">Pricing</p>
+    <h1 class="display">One price per month. <em class="y">No surprises.</em></h1>
+    <p class="lead">Launch prices apply to everyone who joins by 31 January 2027, and you keep yours for your first 6 months. From 1 February 2027, the normal price applies to new clients.</p>
+  </div>
+
+  <section class="sec" aria-labelledby="plans-h" style="padding-top:2.5rem">
+    <div class="wrap">
+      <h2 class="sr" id="plans-h">Plans</h2>
+      <div class="segbar" role="group" aria-label="Who is it for">
+        <button class="tab" type="button" data-seg="umkm" aria-pressed="true">Small business (UMKM)</button>
+        <button class="tab" type="button" data-seg="student" aria-pressed="false">Student founders</button>
+        <button class="tab" type="button" data-seg="creator" aria-pressed="false">Personal brands</button>
+      </div>
+
+      <!-- UMKM -->
+      <div data-group="umkm">
+        <div class="goals" role="group" aria-label="What matters most"><span>What matters most?</span>
+          <button class="tab" type="button" data-pick="umkm-starter" aria-pressed="false">Getting found</button>
+          <button class="tab" type="button" data-pick="umkm-growth" aria-pressed="false">Turning comments into chats</button>
+          <button class="tab" type="button" data-pick="umkm-web" aria-pressed="false">Taking orders online</button>
+        </div>
+        <div class="plans">
+          <article class="plan" id="plan-umkm-starter">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Get-found system</p><h3>UMKM Starter</h3>
+            <p class="for">For shops that need to be found, with a clear way to order.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp3.499.000</s><span class="sr">, launch price </span>Rp2.499.000<small>/ month</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>8 reels + 8 posts a month</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>How to order, in every post</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Google Maps profile text + publish checklist</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Approval link, 2 revisions per piece</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Scheduling and a monthly report in chats and clicks</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> 8 reels and 8 posts every month, each with a clear way to order. Your Google Maps text is ready in week 1.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/90jrxm70x5wj" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+          <article class="plan" id="plan-umkm-growth">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Lead-catcher system</p><h3>UMKM Growth</h3>
+            <p class="for">For shops with comments and DMs that don't turn into orders.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp5.999.000</s><span class="sr">, launch price </span>Rp4.999.000<small>/ month</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>12–15 reels + 12–15 posts a month</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Comment → DM → WhatsApp, automatic</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Lead form and a weekly lead log</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Come-back messages for past customers (you send them)</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Weekly trend and competitor watch</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Monthly strategy call</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> every keyword comment gets an instant reply and DM, every lead is logged, and your report shows which posts brought chats.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/lxe7kp9rjj5j" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+          <article class="plan" id="plan-umkm-web">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Order system</p><h3>Website Build</h3>
+            <p class="for">For shops that need a page where people see prices and order.</p>
+            <p class="price"><span class="sr">Normal price </span><s>from Rp3.999.000</s><span class="sr">, launch price </span>from Rp2.999.000<small>one-time</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>Mobile-first landing page</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Prices and WhatsApp button on the first screen</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Basic SEO and fast loading</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Domain and hosting set up (domain paid separately)</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>2 rounds of changes</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> live 7 working days after your materials are complete. The domain stays in your name.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/yq02zjd34467" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+        </div>
+        <div class="addon">
+          <div><h3>Website Care</h3><p>Hosting, a monthly health check and up to 2 small edits a month, each done within 2 working days. Pairs with Website Build.</p></div>
+          <p class="price">from Rp799.000<small>/ month</small></p>
+        </div>
+      </div>
+
+      <!-- Students -->
+      <div data-group="student" hidden>
+        <p class="studentnote">Student prices need a campus email (e.g. @binus.ac.id) or a student ID card. We check it and delete the photo right after.</p>
+        <div class="goals" role="group" aria-label="What matters most"><span>What matters most?</span>
+          <button class="tab" type="button" data-pick="st-quick" aria-pressed="false">Just start posting</button>
+          <button class="tab" type="button" data-pick="st-standard" aria-pressed="false">First customers and SRL proof</button>
+          <button class="tab" type="button" data-pick="st-web" aria-pressed="false">Taking orders online</button>
+        </div>
+        <div class="plans">
+          <article class="plan" id="plan-st-quick">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Start-posting system</p><h3>Student Quick</h3>
+            <p class="for">For student businesses that need to show up every week.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp1.999.000</s><span class="sr">, launch price </span>Rp1.499.000<small>/ month</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>4 reels + 6 posts a month</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Brand templates</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Hooks and captions written for you</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Approval link, 2 revisions per piece</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Scheduling and a monthly report</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> 4 reels and 6 posts every month on the dates we agree. A missing piece is refunded.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/velv70nzz546" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+          <article class="plan" id="plan-st-standard">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">First-customers system</p><h3>Student Standard</h3>
+            <p class="for">For founders who need real buyers and traction they can show for SRL.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp2.499.000</s><span class="sr">, launch price </span>Rp1.999.000<small>/ month</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>6 reels (2 premium) + 8 posts a month</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Custom edits and weekly trend hooks</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Content calendar, approvals, scheduling</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Monthly report and a strategy note</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> 6 reels and 8 posts every month, plus a strategy note that explains every change. Numbers always against your starting point.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/gw261ekpm79l" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+          <article class="plan" id="plan-st-web">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Order system</p><h3>Website & Orders</h3>
+            <p class="for">For student brands ready to take orders from a page of their own.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp5.999.000</s><span class="sr">, launch price </span>Rp4.999.000<small>/ month + setup</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>Everything in Student Standard</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Hosted mobile site, maintained for you</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>WhatsApp and Lynk order buttons</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Price updates within 2 working days</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Setup fee: <mark class="todo">to confirm</mark></li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> your site is live by day 14, fast on phones, with prices and the order button on the first screen.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/r1xzk76y3jpm" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Creators -->
+      <div data-group="creator" hidden>
+        <div class="goals" role="group" aria-label="What matters most"><span>What matters most?</span>
+          <button class="tab" type="button" data-pick="cr-kick" aria-pressed="false">Knowing what to post</button>
+          <button class="tab" type="button" data-pick="cr-content" aria-pressed="false">Posting consistently</button>
+          <button class="tab" type="button" data-pick="cr-pro" aria-pressed="false">Getting brand deals</button>
+        </div>
+        <div class="plans">
+          <article class="plan" id="plan-cr-kick">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Clarity system</p><h3>Brand Kickstart</h3>
+            <p class="for">For creators who want to know what they're known for, and what to post next.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp1.999.000</s><span class="sr">, launch price </span>Rp1.499.000<small>one-time</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>60-minute niche and positioning session</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Content pillars</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Bio and profile setup</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>30-day content plan</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Day-30 check-in</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> everything within 5 working days, then a check-in on day 30.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/xerd1gmrqk6k" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+          <article class="plan" id="plan-cr-content">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Consistency system</p><h3>Creator Content</h3>
+            <p class="for">You film. We script, edit and schedule. No more ideas dying in drafts.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp3.499.000</s><span class="sr">, launch price </span>Rp2.999.000<small>/ month</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>Weekly scripts and hooks</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Editing of 8–12 videos you film</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Approvals and scheduling</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Monthly growth report</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> every clip you film comes back edited within 2 working days, with hook, caption and cover ready to approve.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/qpnr49nq4ex2" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+          <article class="plan" id="plan-cr-pro">
+            <span class="badge">Best fit for your goal</span>
+            <p class="sysn">Deal-ready system</p><h3>Creator Pro</h3>
+            <p class="for">For creators ready to turn followers into brand deals.</p>
+            <p class="price"><span class="sr">Normal price </span><s>Rp5.999.000</s><span class="sr">, launch price </span>Rp4.999.000<small>/ month</small></p>
+            <span class="tag tag-sun deal">Launch price until 31 Jan 2027</span>
+            <ul class="checklist">
+              <li><svg class="ic"><use href="#i-check"/></svg>Everything in Creator Content</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Comment → DM automation (freebies, links, collab offers)</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Media kit and rate card</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Pitch emails written for you</li>
+              <li><svg class="ic"><use href="#i-check"/></svg>Monthly brand-deal list</li>
+            </ul>
+            <p class="promise"><b>Our promise:</b> media kit and rate card in month 1, then 10 fitting brands with pitch drafts every month. You choose who to pitch.</p>
+            <div class="btns"><button class="btn btn-sun" type="button" data-go="consult">Book a free consult</button><a class="btn" data-lynk href="https://lynk.id/kreasi_studio/9v9wk4j0w5xn" target="_blank" rel="noopener"><span class="lbl">Pay on Lynk</span></a></div>
+          </article>
+        </div>
+      </div>
+      <p class="note">Add-on on any plan: comment-to-lead automation, priced on your consult. Payment through Lynk (QRIS, bank transfer, e-wallets). Prices in Rupiah. <mark class="todo">Tax note: confirm whether prices include PPN</mark></p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="inc-h">
+    <div class="wrap">
+      <p class="eyebrow">Every plan, whatever the price</p>
+      <h2 class="h2" id="inc-h">What's always included.</h2>
+      <ul class="includes">
+        <li><svg class="ic"><use href="#i-check"/></svg>A real person on WhatsApp, replying within 1 hour in working hours</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Your first content plan within 5 working days of onboarding</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Nothing goes live without your OK, with 2 revisions per piece</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>One weekly WhatsApp update, every Monday by 12:00</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>A monthly report with your real numbers against where you started</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Everything we make is yours to keep, even if you stop</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>No passwords: partner access you can remove any time</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Month by month, with a reminder 3 days before renewal</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <p class="eyebrow">Before you pay any agency</p>
+      <h2 class="h2" id="cmp-h">Six questions to ask. Here are <em class="y">our</em> answers.</h2>
+      <p class="lead">Cheaper plans in Bandung often run Rp450.000–1,5 juta a month. Some are a good deal. Ask these questions and compare like for like.</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th scope="col">Ask them</th><th scope="col">Why it matters</th><th scope="col">KREASI</th></tr></thead>
+          <tbody>
+            <tr><td>How many reels a month?</td><td>Reels get most of the reach. Many cheap plans are mostly template feed posts.</td><td class="us">4–15 a month, depending on plan</td></tr>
+            <tr><td>What does the report show?</td><td>Followers don't pay rent. Chats and orders do.</td><td class="us">Chats, clicks, leads and orders, against your start</td></tr>
+            <tr><td>Is there a minimum contract?</td><td>Three-month lock-ins are common.</td><td class="us">None. Month to month.</td></tr>
+            <tr><td>Do they need your password?</td><td>Sharing passwords puts your account at risk.</td><td class="us">Never. Partner access only.</td></tr>
+            <tr><td>Who owns the content if you stop?</td><td>Some agencies keep templates and files.</td><td class="us">You do, once paid.</td></tr>
+            <tr><td>What happens if they're late?</td><td>A promise without a consequence is a hope.</td><td class="us">Cashback guarantee, in writing</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- =================== GUARANTEE =================== -->
+<div class="view" id="v-guarantee">
+  <div class="wrap phead">
+    <p class="eyebrow">Cashback guarantee</p>
+    <h1 class="display">We're new, so we take the <em class="y">risk</em>.</h1>
+    <p class="lead">Three guarantees on what we control: how many pieces you get, when you get them, and whether the first month was worth it.</p>
+  </div>
+
+  <section class="sec" style="padding-top:2.5rem" aria-labelledby="g-h">
+    <div class="wrap">
+      <h2 class="sr" id="g-h">The three guarantees</h2>
+      <div class="gcards">
+        <article class="gc"><p class="v">100<small>%</small></p><h3>Every piece, or money back</h3><p>Fewer pieces than your plan in a month? We refund each missing piece pro-rata, or give you twice its value as credit next month. You choose.</p></article>
+        <article class="gc"><p class="v">1<small>free reel</small></p><h3>First plan on time</h3><p>Your first content plan arrives within 5 working days of complete onboarding. Any later, and you get 1 extra reel, free.</p></article>
+        <article class="gc"><p class="v">50<small>% back</small></p><h3>First month not for you?</h3><p>Within 7 days of receiving your first plan and first 3 pieces, you can stop and get half of your first month back.</p></article>
+      </div>
+
+      <div class="calc" aria-label="Example refund calculation">
+        <span class="tag">Example · how a pro-rata refund works</span>
+        <div class="rows">
+          <div><span>UMKM Starter, launch price</span><b>Rp2.499.000</b></div>
+          <div><span>Pieces in the plan (8 reels + 8 posts)</span><b>16</b></div>
+          <div><span>Value of one piece</span><b>Rp156.188</b></div>
+          <div><span>Pieces missing that month</span><b>2</b></div>
+          <div class="hl"><span>Refund to your account</span><b>Rp312.375</b></div>
+          <div><span>Or, as credit next month (2×)</span><b>Rp624.750</b></div>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:3rem">
+        <div>
+          <h2 class="h2" style="font-size:1.5rem">How it stays fair</h2>
+          <ul class="fair">
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>You send materials within 3 working days and feedback within 2 working days. Waiting time on your side pauses our deadlines.</span></li>
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>Claims are made within 7 days after the month ends (for the first-month guarantee, within its 7-day window).</span></li>
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>We pay within 7 working days, to a bank account in your name.</span></li>
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>Cashback in any month is capped at 100% of that month's fee.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="h2" style="font-size:1.5rem">What it doesn't cover</h2>
+          <ul class="fair">
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>Ad spend, followers, views, likes or sales. Nobody can honestly promise those, so we don't.</span></li>
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>Pieces you didn't approve by the end of the month. They count as delivered.</span></li>
+            <li><svg class="ic"><use href="#i-dot"/></svg><span>Delays caused by platforms (Instagram, TikTok, Meta) being down or limiting accounts.</span></li>
+          </ul>
+          <p class="note">To claim, send us a WhatsApp with your plan and the month. The binding rules are in <a class="textlink" href="#terms">the service agreement, Pasal 9</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- =================== TERMS =================== -->
+<div class="view" id="v-terms">
+  <div class="wrap phead">
+    <p class="eyebrow">Service agreement</p>
+    <h1 class="display">Syarat &amp; Ketentuan Layanan</h1>
+    <p class="lead">The full agreement between you and KREASI Studio. It's written in Bahasa Indonesia, which is the binding version. The English summary below is for convenience.</p>
+    <p class="draft"><svg class="ic"><use href="#i-info"/></svg><span><b>Draft v16, not in force yet.</b> Items outlined in yellow need the founder's input. Have this text checked by someone legally qualified before it goes live.</span></p>
+  </div>
+  <div class="wrap legal">
+    <nav class="toc" aria-label="Isi"><p>Isi</p><ol data-toc="terms-doc"></ol></nav>
+    <article class="doc" id="terms-doc">
+      <div class="summary" lang="en">
+        <h2>In short (English)</h2>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>The agreement starts when you pay on Lynk and tick "I agree" on the onboarding form.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Month to month. Stop any time by not renewing. No minimum term.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>You get the pieces listed in your plan every month. Nothing goes live without your OK. 2 revisions per piece.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>You send materials within 3 working days and feedback within 2. Waiting on your side pauses our deadlines.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>You own the final content once paid. No passwords, partner access only.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>We never promise followers, views or sales. The cashback guarantee covers delivery and timing.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Changes to these terms are announced 30 days ahead, and you can leave without cost if you disagree.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Indonesian law applies. The Indonesian text is the binding version.</li>
+        </ul>
+      </div>
+      <p class="meta">Versi: v16 (draf) · Terakhir diperbarui: 1 Desember 2026 · Berlaku mulai: 14 Desember 2026 <mark class="todo">usulan</mark></p>
+
+      <section><h2><span class="pn">Pasal 1</span>Para pihak dan definisi</h2>
+        <ol class="cl">
+          <li>Perjanjian ini dibuat antara <strong>KREASI Studio</strong>, usaha di Bandung, Jawa Barat, yang dijalankan oleh Alexander Archi <mark class="todo">bentuk usaha &amp; NIB, jika sudah terdaftar</mark> ("KREASI", "kami"), dan orang atau usaha yang membeli Paket kami ("Klien", "Anda").</li>
+          <li><strong>Paket</strong> adalah layanan yang Anda pilih, dengan isi dan harga seperti tercantum di halaman Harga pada tanggal pembayaran. Isi Paket itu menjadi bagian dari perjanjian ini.</li>
+          <li><strong>Konten</strong> adalah reels, post, carousel, caption, naskah, desain, halaman web dan materi lain yang kami buat untuk Anda.</li>
+          <li><strong>Hari Kerja</strong> adalah Senin sampai Sabtu, kecuali hari libur nasional. <strong>Jam kerja</strong> adalah 09.00–18.00 WIB.</li>
+          <li><strong>Onboarding Lengkap</strong> berarti Anda sudah membayar, mengisi formulir onboarding, mengirim materi awal, dan memberi akses partner.</li>
+          <li><strong>Bulan Layanan</strong> adalah periode satu bulan yang dimulai pada tanggal Onboarding Lengkap, dan setiap periode satu bulan sesudahnya.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 2</span>Berlakunya perjanjian</h2>
+        <ol class="cl">
+          <li>Perjanjian ini berlaku saat Anda membayar Paket melalui Lynk, dengan tautan ke perjanjian ini tercantum di halaman checkout, dan dikonfirmasi dengan mencentang "Saya setuju" di formulir onboarding. Persetujuan elektronik ini sah dan mengikat menurut peraturan tentang informasi dan transaksi elektronik.</li>
+          <li>Harga Paket Mahasiswa berlaku setelah status mahasiswa Anda terverifikasi dengan email kampus atau kartu tanda mahasiswa.</li>
+          <li>Anda menyatakan berusia minimal 18 tahun, atau sudah mendapat izin dari orang tua atau wali.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 3</span>Lingkup layanan</h2>
+        <ol class="cl">
+          <li>Jumlah dan jenis Konten per Bulan Layanan mengikuti Paket Anda.</li>
+          <li>Tidak termasuk dalam Paket, kecuali disepakati tertulis: biaya iklan berbayar, sesi foto atau video di lokasi, pembelian domain, langganan alat atas nama Klien, produk sampel, dan pengelolaan platform yang tidak tercantum di Paket.</li>
+          <li>Pekerjaan di luar Paket dihitung terpisah dan baru dikerjakan setelah Anda menyetujui harga dan jadwalnya secara tertulis (WhatsApp cukup).</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 4</span>Kewajiban Klien</h2>
+        <ol class="cl">
+          <li>Mengirim materi yang kami minta (logo, foto atau video produk, harga, info usaha) paling lambat 3 Hari Kerja sejak diminta.</li>
+          <li>Memberi persetujuan atau masukan atas draf paling lambat 2 Hari Kerja sejak draf dikirim.</li>
+          <li>Memastikan informasi yang Anda berikan benar dan sah, termasuk harga, promo, klaim produk (misalnya halal, izin BPOM, atau manfaat produk), serta hak atas foto, musik, dan merek yang Anda kirim. Anda bertanggung jawab atas klaim produk Anda sendiri.</li>
+          <li>Memberi akses melalui fitur partner atau manager resmi (seperti Meta Business Suite dan Google Business Profile). Kami tidak pernah meminta password.</li>
+          <li>Membayar tepat waktu sesuai Pasal 7.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 5</span>Persetujuan dan revisi</h2>
+        <ol class="cl">
+          <li>Tidak ada Konten yang tayang tanpa persetujuan Anda.</li>
+          <li>Setiap Konten mendapat 2 kali revisi tanpa biaya. Revisi ketiga dan seterusnya disepakati dulu bersama Anda, baik sebagai biaya tambahan maupun tanpa biaya, sebelum dikerjakan.</li>
+          <li>Revisi adalah perubahan atas draf yang sama, seperti teks, warna, urutan, atau potongan. Mengganti ide atau format sepenuhnya dihitung sebagai Konten baru.</li>
+          <li>Jika persetujuan belum kami terima dalam 2 Hari Kerja, Konten tersebut tidak kami tayangkan dan jadwalnya bergeser tanpa dihitung sebagai keterlambatan kami. Konten yang sudah kami kirim tetapi belum Anda setujui sampai akhir Bulan Layanan dihitung sebagai terkirim.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 6</span>Jadwal dan komunikasi</h2>
+        <ol class="cl">
+          <li>Rencana konten pertama kami kirim paling lambat 5 Hari Kerja setelah Onboarding Lengkap.</li>
+          <li>Update mingguan kami kirim melalui WhatsApp setiap Senin paling lambat pukul 12.00 WIB.</li>
+          <li>Laporan bulanan kami kirim paling lambat tanggal 3 setiap bulan. Laporan memuat chat, klik, leads, dan order yang Anda laporkan, dibandingkan kondisi awal. Angka yang tidak tersedia ditulis apa adanya, tidak pernah ditebak.</li>
+          <li>Pesan WhatsApp di jam kerja kami balas paling lambat 1 jam. Pesan di luar jam kerja kami balas paling lambat 1 jam setelah jam kerja dimulai.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 7</span>Harga, pembayaran, dan perpanjangan</h2>
+        <ol class="cl">
+          <li>Harga dalam Rupiah sesuai halaman Harga pada tanggal pembayaran. <mark class="todo">Status pajak: tulis "sudah termasuk PPN" atau "KREASI belum berstatus PKP"</mark></li>
+          <li>Paket bulanan dibayar di muka melalui Lynk (QRIS, transfer bank, atau e-wallet). Kami mengingatkan Anda 3 hari sebelum tanggal perpanjangan. Tidak ada penagihan otomatis.</li>
+          <li>Harga launch berlaku bagi Klien yang bergabung paling lambat 31 Januari 2027, selama 6 bulan pertama langganan tanpa jeda. Tanpa jeda berarti perpanjangan tidak terlambat lebih dari 7 hari. Setelah itu berlaku harga normal, dan kami memberi tahu Anda paling lambat 30 hari sebelumnya.</li>
+          <li>Harga normal yang dicoret di halaman Harga adalah harga yang benar-benar berlaku untuk Klien baru mulai 1 Februari 2027.</li>
+          <li>Paket sekali bayar (Website Build, Brand Kickstart) memakai harga pada hari pembayaran.</li>
+          <li>Jika pembayaran perpanjangan terlambat lebih dari 7 hari, layanan kami jeda sampai pembayaran diterima.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 8</span>Masa berlaku dan penghentian</h2>
+        <ol class="cl">
+          <li>Paket bulanan berlaku per bulan, tanpa masa kontrak minimum. Anda dapat berhenti kapan saja dengan tidak memperpanjang. Mohon kabari kami sebelum tanggal perpanjangan.</li>
+          <li>Bulan Layanan yang sudah dibayar tetap kami selesaikan sampai akhir, kecuali Anda memakai garansi kepuasan bulan pertama (Pasal 9.3).</li>
+          <li>Kami dapat menghentikan layanan jika Klien meminta Konten yang melanggar hukum atau aturan platform, menyesatkan konsumen, melecehkan tim kami, atau tidak membayar. Bagian Bulan Layanan yang sudah dibayar tetapi belum dikerjakan kami kembalikan secara pro-rata, kecuali penghentian karena tidak membayar.</li>
+          <li>Setelah layanan berakhir: Konten final yang sudah dibayar tetap milik Anda; silakan cabut akses partner kami, atau kami lepaskan sendiri dalam 7 hari; file kerja kami simpan 30 hari agar Anda bisa meminta salinannya, lalu kami hapus.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 9</span>Garansi cashback</h2>
+        <ol class="cl">
+          <li><strong>Garansi pengiriman.</strong> Jika Konten yang terkirim dalam satu Bulan Layanan kurang dari Paket, kami mengembalikan dana pro-rata per Konten yang kurang, atau memberi dua kali nilainya sebagai kredit bulan berikutnya, sesuai pilihan Anda.</li>
+          <li><strong>Garansi tepat waktu.</strong> Jika rencana konten pertama terlambat lebih dari 5 Hari Kerja setelah Onboarding Lengkap, Anda mendapat 1 reel tambahan tanpa biaya.</li>
+          <li><strong>Garansi kepuasan bulan pertama.</strong> Dalam 7 hari setelah Anda menerima rencana konten pertama dan 3 Konten pertama, Anda dapat berhenti dan menerima kembali 50% biaya bulan pertama.</li>
+          <li>Syarat: materi dikirim dalam 3 Hari Kerja dan masukan dalam 2 Hari Kerja; klaim diajukan paling lambat 7 hari setelah Bulan Layanan berakhir (untuk Pasal 9.3, dalam jangka 7 hari tersebut); dana dikirim paling lambat 7 Hari Kerja ke rekening atas nama Klien; total cashback dalam satu bulan paling banyak 100% biaya bulan itu.</li>
+          <li>Garansi tidak mencakup biaya iklan, jumlah followers, views, likes, atau penjualan, serta keterlambatan karena gangguan atau pembatasan dari platform.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 10</span>Tidak ada jaminan hasil</h2>
+        <p>Kami tidak menjanjikan jumlah followers, views, jangkauan, penjualan, atau pendapatan tertentu. Hasil dipengaruhi banyak hal di luar kendali kami, termasuk algoritma platform, produk, harga, dan layanan Anda. Laporan kami selalu memakai angka yang nyata.</p>
+      </section>
+
+      <section><h2><span class="pn">Pasal 11</span>Hak atas Konten</h2>
+        <ol class="cl">
+          <li>Setelah dibayar lunas, Konten final menjadi milik Anda dan boleh Anda pakai di mana saja, termasuk setelah berhenti berlangganan.</li>
+          <li>Template, sistem, alat, dan cara kerja internal KREASI tetap milik KREASI. Untuk website, kode halaman Anda boleh Anda bawa, dan domain selalu atas nama Anda.</li>
+          <li>Kami hanya menampilkan Konten atau hasil Anda sebagai portofolio atau studi kasus setelah mendapat izin tertulis dari Anda, dan izin itu bisa Anda cabut kapan saja.</li>
+          <li>Musik hanya kami ambil dari pustaka berlisensi di dalam platform. Aset stok dan aset buatan AI kami pakai sesuai lisensi alatnya.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 12</span>Penggunaan AI</h2>
+        <ol class="cl">
+          <li>Kami memakai alat AI untuk membantu menulis, mendesain, dan menganimasikan Konten. Setiap Konten diperiksa manusia sebelum dikirim kepada Anda.</li>
+          <li>Kami tidak membuat orang palsu, testimoni palsu, ulasan palsu, atau hasil palsu.</li>
+          <li>Visual atau suara buatan AI yang realistis diberi label sesuai aturan platform yang berlaku.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 13</span>Akses akun dan platform</h2>
+        <ol class="cl">
+          <li>Akses ke akun Anda hanya melalui fitur resmi (partner, manager, atau undangan tim). Anda dapat mencabutnya kapan saja.</li>
+          <li>Kami tidak bertanggung jawab atas tindakan platform, seperti perubahan algoritma, pembatasan, gangguan, atau penonaktifan akun, yang bukan akibat kelalaian kami. Jika itu terjadi, kami membantu proses pemulihan sebisa kami.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 14</span>Kerahasiaan</h2>
+        <p>Kedua pihak menjaga kerahasiaan informasi bisnis pihak lain, seperti angka penjualan, harga modal, data pelanggan, dan rencana usaha, selama perjanjian berlaku dan 2 tahun sesudahnya, kecuali jika diwajibkan oleh hukum.</p>
+      </section>
+
+      <section><h2><span class="pn">Pasal 15</span>Pelindungan data pribadi</h2>
+        <ol class="cl">
+          <li>Untuk data pribadi Anda sebagai Klien, KREASI adalah pengendali data. Rinciannya ada di <a class="textlink" href="#privacy">Kebijakan Privasi</a>.</li>
+          <li>Untuk data pelanggan Anda yang kami proses atas nama Anda (misalnya komentar, DM, dan formulir leads pada paket UMKM Growth dan Creator Pro), Anda adalah pengendali data dan KREASI adalah prosesor data. Kami memproses data itu hanya sesuai instruksi Anda dan untuk layanan ini, menjaganya dengan pengamanan yang wajar, mencatat nama depan saja di catatan internal, memberi tahu Anda paling lambat 24 jam setelah kami mengetahui adanya kegagalan pelindungan data, dan menghapus atau mengembalikan data itu paling lambat 30 hari setelah layanan berakhir.</li>
+          <li>Anda menjamin memiliki dasar pemrosesan yang sah, misalnya persetujuan, untuk data pelanggan yang Anda minta kami proses.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 16</span>Batas tanggung jawab</h2>
+        <p>Sejauh diizinkan hukum, tanggung jawab KREASI atas suatu klaim paling banyak sebesar biaya yang Anda bayar untuk Bulan Layanan tempat masalah itu terjadi. Kami tidak bertanggung jawab atas kerugian tidak langsung, seperti kehilangan keuntungan. Batas ini tidak berlaku untuk kerugian akibat kesengajaan atau kelalaian berat kami.</p>
+      </section>
+
+      <section><h2><span class="pn">Pasal 17</span>Keadaan kahar</h2>
+        <p>Kewajiban yang terhambat oleh bencana alam, gangguan listrik atau internet yang luas, kebijakan pemerintah, atau gangguan besar pada platform ditunda selama keadaan itu berlangsung. Jika berlangsung lebih dari 14 hari, salah satu pihak boleh menghentikan perjanjian, dan bagian Bulan Layanan yang belum dikerjakan dikembalikan secara pro-rata.</p>
+      </section>
+
+      <section><h2><span class="pn">Pasal 18</span>Perubahan syarat</h2>
+        <p>Perubahan atas syarat ini kami umumkan di situs dan melalui WhatsApp paling lambat 30 hari sebelum berlaku. Jika Anda tidak setuju, Anda boleh berhenti sebelum tanggal berlakunya tanpa biaya. Perubahan tidak berlaku surut untuk Bulan Layanan yang sudah dibayar.</p>
+      </section>
+
+      <section><h2><span class="pn">Pasal 19</span>Hukum dan penyelesaian sengketa</h2>
+        <ol class="cl">
+          <li>Perjanjian ini tunduk pada hukum Republik Indonesia.</li>
+          <li>Perselisihan diselesaikan dulu secara musyawarah dalam 30 hari. Jika tidak tercapai kesepakatan, perselisihan diselesaikan melalui Pengadilan Negeri Bandung, tanpa mengurangi hak konsumen untuk menempuh Badan Penyelesaian Sengketa Konsumen sesuai Undang-Undang Perlindungan Konsumen.</li>
+          <li>Perjanjian ini dibuat dalam Bahasa Indonesia. Jika ada perbedaan dengan terjemahan, versi Bahasa Indonesia yang berlaku.</li>
+        </ol>
+      </section>
+
+      <section><h2><span class="pn">Pasal 20</span>Kontak</h2>
+        <p>KREASI Studio, Bandung, Jawa Barat <mark class="todo">alamat korespondensi</mark>. WhatsApp: <span class="mono">0823-1939-0715</span>. Email: <mark class="todo">email resmi, mis. halo@kreasistudio.online</mark>. Instagram: @kreasistudioofficial.</p>
+      </section>
+    </article>
+  </div>
+</div>
+
+<!-- =================== PRIVACY =================== -->
+<div class="view" id="v-privacy">
+  <div class="wrap phead">
+    <p class="eyebrow">Privacy policy</p>
+    <h1 class="display">Kebijakan Privasi</h1>
+    <p class="lead">How KREASI Studio collects, uses and protects personal data, in line with Indonesia's Personal Data Protection Law (UU No. 27 Tahun 2022). Written in Bahasa Indonesia, with an English summary.</p>
+    <p class="draft"><svg class="ic"><use href="#i-info"/></svg><span><b>Draft v16, not in force yet.</b> Items outlined in yellow need the founder's input, and the security promises in section 9 must be true before this goes live.</span></p>
+  </div>
+  <div class="wrap legal">
+    <nav class="toc" aria-label="Isi"><p>Isi</p><ol data-toc="privacy-doc"></ol></nav>
+    <article class="doc" id="privacy-doc">
+      <div class="summary" lang="en">
+        <h2>In short (English)</h2>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>We collect only what we need to reply to you, deliver your plan and get paid.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>This website sets no tracking cookies and runs no analytics.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>We never sell your data and never ask for passwords.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>We use services like Lynk, Tally, Google, Meta and Notion to run the work. Some store data outside Indonesia.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Student ID photos are deleted right after we check them.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>You can ask to see, correct, download or delete your data, or withdraw consent. We reply within 3 × 24 hours.</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>If a data breach affects you, we tell you within 3 × 24 hours.</li>
+        </ul>
+      </div>
+      <p class="meta">Versi: v16 (draf) · Terakhir diperbarui: 1 Desember 2026 · Berlaku mulai: 14 Desember 2026 <mark class="todo">usulan</mark></p>
+
+      <section><h2><span class="pn">1</span>Siapa kami</h2>
+        <p>Pengendali data pribadi Anda adalah <strong>KREASI Studio</strong>, usaha di Bandung, Jawa Barat, yang dijalankan oleh Alexander Archi <mark class="todo">bentuk usaha &amp; NIB</mark>. Untuk urusan privasi, hubungi kami melalui WhatsApp <span class="mono">0823-1939-0715</span> atau email <mark class="todo">email resmi</mark>.</p>
+      </section>
+
+      <section><h2><span class="pn">2</span>Data yang kami kumpulkan dan untuk apa</h2>
+        <div class="tbl"><table>
+          <thead><tr><th scope="col">Kapan</th><th scope="col">Data</th><th scope="col">Untuk apa</th><th scope="col">Dasar</th></tr></thead>
+          <tbody>
+            <tr><td>Anda chat, konsultasi, atau mengisi formulir leads</td><td>Nama, nomor WhatsApp, nama usaha, akun Instagram/TikTok, tujuan, isi pesan</td><td>Membalas dan memberi rekomendasi</td><td>Persetujuan; langkah sebelum perjanjian</td></tr>
+            <tr><td>Anda membayar di Lynk</td><td>Nama, nomor WhatsApp, nama brand, akun Instagram/TikTok, tujuan. Data pembayaran diproses Lynk dan penyedia pembayaran; kami tidak menerima nomor kartu.</td><td>Mencatat pesanan dan memulai layanan</td><td>Perjanjian</td></tr>
+            <tr><td>Verifikasi harga mahasiswa</td><td>Email kampus atau foto kartu tanda mahasiswa</td><td>Mengecek status mahasiswa. Foto dihapus setelah dicek, paling lambat 7 hari; kami hanya menyimpan "terverifikasi", nama kampus, dan masa berlaku.</td><td>Persetujuan</td></tr>
+            <tr><td>Onboarding dan selama layanan</td><td>Info usaha, logo, foto produk, insight akun lewat akses partner, persetujuan konten, percakapan WhatsApp, catatan panggilan</td><td>Membuat, menjadwalkan, dan melaporkan Konten</td><td>Perjanjian</td></tr>
+            <tr><td>Laporan bulanan</td><td>Angka akun (jangkauan, klik, chat) dan jumlah order yang Anda laporkan</td><td>Menyusun laporan dibandingkan kondisi awal</td><td>Perjanjian</td></tr>
+            <tr><td>Klaim garansi</td><td>Nama pemilik rekening dan nomor rekening</td><td>Mengirim cashback</td><td>Perjanjian; kewajiban hukum (pembukuan)</td></tr>
+            <tr><td>Anda membuka situs ini</td><td>Alamat IP dan data teknis di log server hosting</td><td>Keamanan dan menjaga situs tetap berjalan</td><td>Kepentingan yang sah</td></tr>
+          </tbody>
+        </table></div>
+        <p style="margin-top:1rem">Situs ini tidak memasang cookie pelacak dan tidak memakai analytics. Huruf (font) dimuat dari Google Fonts, sehingga alamat IP Anda terlihat oleh Google saat halaman dibuka.</p>
+      </section>
+
+      <section><h2><span class="pn">3</span>Data pelanggan dari Klien kami</h2>
+        <p>Pada paket dengan fitur comment-to-lead, kami memproses komentar, DM, dan isian formulir dari pelanggan Klien kami atas nama Klien. Dalam hal ini Klien adalah pengendali data dan kami prosesor data, sesuai Pasal 15 Syarat &amp; Ketentuan. Jika Anda pelanggan salah satu Klien kami dan ingin menggunakan hak Anda, hubungi usaha tersebut. Kami akan membantu meneruskan permintaan Anda.</p>
+      </section>
+
+      <section><h2><span class="pn">4</span>Yang tidak kami lakukan</h2>
+        <ul class="dots">
+          <li>Menjual atau menyewakan data pribadi.</li>
+          <li>Meminta password akun Anda.</li>
+          <li>Memakai data Anda untuk iklan pihak lain.</li>
+          <li>Menampilkan nama, Konten, atau hasil Anda tanpa izin tertulis.</li>
+          <li>Menulis nomor telepon, email, atau nomor identitas di catatan kerja internal. Di sana kami hanya memakai nama depan.</li>
+        </ul>
+      </section>
+
+      <section><h2><span class="pn">5</span>Pihak yang membantu kami</h2>
+        <p>Kami memakai layanan berikut untuk menjalankan pekerjaan. Mereka hanya menerima data yang perlu untuk fungsinya.</p>
+        <div class="tbl"><table>
+          <thead><tr><th scope="col">Layanan</th><th scope="col">Fungsi</th></tr></thead>
+          <tbody>
+            <tr><td>Lynk</td><td>Halaman produk, checkout, dan pembayaran</td></tr>
+            <tr><td>Tally</td><td>Formulir leads, onboarding, dan persetujuan konten</td></tr>
+            <tr><td>Google (Gmail, Drive, Calendar)</td><td>Email, penyimpanan file kerja, jadwal panggilan</td></tr>
+            <tr><td>Meta (Instagram, Facebook, WhatsApp)</td><td>Komunikasi dan pengelolaan akun lewat akses partner</td></tr>
+            <tr><td>ManyChat</td><td>Balasan otomatis komentar ke DM (paket tertentu)</td></tr>
+            <tr><td>Buffer, Metricool</td><td>Penjadwalan dan statistik posting</td></tr>
+            <tr><td>Notion</td><td>Catatan kerja, daftar konten, dan catatan leads (nama depan saja)</td></tr>
+            <tr><td>Netlify, Hostinger</td><td>Hosting situs dan domain</td></tr>
+            <tr><td>Anthropic (Claude), Higgsfield</td><td>Alat AI untuk menyusun draf dan membuat visual. Kami tidak memasukkan data pribadi yang tidak diperlukan.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section><h2><span class="pn">6</span>Transfer data ke luar Indonesia</h2>
+        <p>Beberapa layanan di atas menyimpan data di server di luar Indonesia, misalnya di Amerika Serikat atau Singapura. Sesuai UU Pelindungan Data Pribadi, kami hanya memakai penyedia yang menerapkan pelindungan data yang memadai dan terikat ketentuan layanan yang melindungi data tersebut.</p>
+      </section>
+
+      <section><h2><span class="pn">7</span>Berapa lama kami menyimpan data</h2>
+        <ul class="dots">
+          <li><strong>Calon klien yang belum bergabung:</strong> 12 bulan sejak kontak terakhir, lalu dihapus.</li>
+          <li><strong>Klien:</strong> selama berlangganan, ditambah 30 hari untuk file kerja.</li>
+          <li><strong>Data transaksi dan pembukuan:</strong> 10 tahun, sesuai kewajiban perpajakan.</li>
+          <li><strong>Foto kartu tanda mahasiswa:</strong> dihapus setelah verifikasi, paling lambat 7 hari.</li>
+          <li><strong>Data pelanggan Klien:</strong> dihapus atau dikembalikan paling lambat 30 hari setelah layanan berakhir.</li>
+          <li><strong>Log server:</strong> sesuai kebijakan penyedia hosting.</li>
+        </ul>
+      </section>
+
+      <section><h2><span class="pn">8</span>Hak Anda</h2>
+        <p>Sesuai UU Pelindungan Data Pribadi, Anda berhak:</p>
+        <ul class="dots">
+          <li>mendapat informasi tentang pemrosesan data Anda;</li>
+          <li>mengakses dan mendapat salinan data Anda;</li>
+          <li>memperbaiki data yang salah atau tidak lengkap;</li>
+          <li>meminta data Anda dihapus;</li>
+          <li>menarik persetujuan yang pernah Anda berikan;</li>
+          <li>menunda atau membatasi pemrosesan;</li>
+          <li>keberatan atas keputusan yang sepenuhnya otomatis (kami tidak membuat keputusan seperti itu tentang Anda);</li>
+          <li>meminta data Anda dalam format yang bisa dipindahkan;</li>
+          <li>menggugat dan menerima ganti rugi sesuai hukum.</li>
+        </ul>
+        <p>Kirim permintaan melalui WhatsApp atau email. Kami menjawab paling lambat 3 × 24 jam. Penarikan persetujuan tidak memengaruhi pemrosesan sebelumnya, dan sebagian data tetap wajib kami simpan karena kewajiban hukum, seperti pembukuan.</p>
+      </section>
+
+      <section><h2><span class="pn">9</span>Keamanan dan kegagalan pelindungan data</h2>
+        <ul class="dots">
+          <li>Akses ke data dibatasi untuk keperluan pekerjaan saja.</li>
+          <li>Akun bisnis kami dilindungi verifikasi 2 langkah. <mark class="todo">Aktifkan dulu di semua akun bisnis sebelum kalimat ini tayang</mark></li>
+          <li>Folder Klien bersifat pribadi dan hanya dibagikan kepada Klien yang bersangkutan.</li>
+          <li>Kami memakai akses partner, bukan password.</li>
+        </ul>
+        <p>Jika terjadi kegagalan pelindungan data pribadi yang memengaruhi Anda, kami memberi tahu Anda dan lembaga yang berwenang paling lambat 3 × 24 jam, beserta apa yang terjadi dan langkah yang kami ambil.</p>
+      </section>
+
+      <section><h2><span class="pn">10</span>Anak</h2>
+        <p>Layanan kami ditujukan untuk pelaku usaha berusia 18 tahun ke atas. Data anak di bawah 18 tahun hanya kami proses dengan persetujuan orang tua atau wali.</p>
+      </section>
+
+      <section><h2><span class="pn">11</span>Perubahan kebijakan</h2>
+        <p>Perubahan penting atas kebijakan ini kami umumkan di situs dan melalui WhatsApp kepada Klien paling lambat 30 hari sebelum berlaku.</p>
+      </section>
+
+      <section><h2><span class="pn">12</span>Kontak dan pengaduan</h2>
+        <p>Pertanyaan atau keluhan tentang privasi: WhatsApp <span class="mono">0823-1939-0715</span> atau email <mark class="todo">email resmi</mark>. Jika Anda tidak puas dengan jawaban kami, Anda dapat mengadu kepada lembaga penyelenggara pelindungan data pribadi sesuai peraturan yang berlaku.</p>
+      </section>
+    </article>
+  </div>
+</div>
+
+<!-- =================== CONSULT (every view) =================== -->
+<section class="consult" id="consult" aria-labelledby="consult-h">
+  <div class="wrap">
+    <p class="eyebrow">Free 20-minute consult</p>
+    <h2 class="h2" id="consult-h">Let's find what's <em class="y">costing you customers</em>.</h2>
+    <p class="lead">We look at your account together, find the leak that loses you the most orders, and work out what fixing it could be worth with your own numbers. Then we recommend one plan, or tell you honestly if we're not the fit.</p>
+    <div class="opts">
+      <div class="opt">
+        <h3><svg class="ic"><use href="#i-chat"/></svg>WhatsApp</h3>
+        <div class="telrow"><span class="tel" id="tel">0823-1939-0715</span><button class="copybtn" type="button" data-copy="0823-1939-0715" data-copy-target="tel"><svg class="ic"><use href="#i-copy"/></svg>Copy</button></div>
+        <p>Fastest. We reply within 1 hour, Mon–Sat 09.00–18.00 WIB.</p>
+        <div class="btns"><a class="btn btn-sun" href="https://wa.me/6282319390715?text=Halo%20KREASI%2C%20saya%20mau%20konsultasi%20gratis%2020%20menit.%20Nama%3A%20...%20Usaha%3A%20..." target="_blank" rel="noopener">Open WhatsApp <svg class="ic"><use href="#i-out"/></svg></a></div>
+      </div>
+      <div class="opt">
+        <h3><svg class="ic"><use href="#i-cal"/></svg>Book a time</h3>
+        <p>Pick a slot for a free 20-minute call on Lynk. Online, or in person in Bandung.</p>
+        <div class="btns"><a class="btn" href="https://lynk.id/kreasi_studio/noj5x79j1d7v" target="_blank" rel="noopener">Book on Lynk <svg class="ic"><use href="#i-out"/></svg></a></div>
+      </div>
+      <div class="opt">
+        <h3><svg class="ic"><use href="#i-form"/></svg>30-second form</h3>
+        <p>Prefer to write? Tell us about your business and we'll message you.</p>
+        <div class="btns"><a class="btn" href="https://tally.so/r/q5DMQG?client=KREASI&amp;kw=WEBSITE" target="_blank" rel="noopener">Fill the form <svg class="ic"><use href="#i-out"/></svg></a></div>
+      </div>
+    </div>
+    <ol class="callsteps">
+      <li>You tell us how customers find you and where they drop off.</li>
+      <li>We look at your account together and share quick wins.</li>
+      <li>You get one recommendation, the price, and simple math on what it could be worth.</li>
+    </ol>
+    <p class="note">Each button opens WhatsApp, Lynk or Tally in a new tab. Nothing is sent until you send it there.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#home"><b aria-hidden="true">K</b><span>KREASI <em>Studio</em></span></a>
+        <p class="blurb">Instagram content, comment-to-WhatsApp leads and websites for small businesses in Bandung. Orders, not likes.</p>
+      </div>
+      <div><h4>Studio</h4><ul>
+        <li><a href="#home">Home</a></li><li><a href="#content">Content creation</a></li><li><a href="#process">How we work</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#guarantee">Cashback guarantee</a></li>
+      </ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="#terms">Syarat &amp; ketentuan</a></li><li><a href="#privacy">Kebijakan privasi</a></li><li><a href="#guarantee">Garansi cashback</a></li>
+      </ul></div>
+      <div><h4>Service pages</h4><ul>
+        <li><a href="https://kreasistudio.online/instagram-management-bandung/" target="_blank" rel="noopener">Instagram management</a></li>
+        <li><a href="https://kreasistudio.online/website-design-bandung/" target="_blank" rel="noopener">Website design</a></li>
+        <li><a href="https://kreasistudio.online/whatsapp-leads-bandung/" target="_blank" rel="noopener">WhatsApp leads</a></li>
+        <li><a href="https://kreasistudio.online/jasa-kelola-instagram-bandung/" target="_blank" rel="noopener">Jasa kelola Instagram</a></li>
+      </ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><span class="mono">0823-1939-0715</span> (WhatsApp)</li>
+        <li><a href="https://www.instagram.com/kreasistudioofficial/" target="_blank" rel="noopener">Instagram @kreasistudioofficial</a></li>
+        <li><a href="https://www.tiktok.com/@kreasistudioofficial" target="_blank" rel="noopener">TikTok @kreasistudioofficial</a></li>
+        <li><a href="https://lynk.id/kreasi_studio" target="_blank" rel="noopener">lynk.id/kreasi_studio</a></li>
+        <li class="hours">Mon–Sat, 09.00–18.00 WIB</li>
+      </ul></div>
+    </div>
+    <div class="legal-line"><span>© 2026 KREASI Studio · Bandung, Jawa Barat</span><span>v16 draft · 1 Dec 2026 · not live yet</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var VIEWS=["home","content","process","pricing","guarantee","terms","privacy"];
+  var root=document.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var nav=document.getElementById("nav"), menuBtn=document.getElementById("menu-btn");
+
+  function closeMenu(){nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.setAttribute("aria-label","Open menu");}
+  menuBtn.addEventListener("click",function(){var open=!nav.classList.contains("open");nav.classList.toggle("open",open);menuBtn.setAttribute("aria-expanded",String(open));menuBtn.setAttribute("aria-label",open?"Close menu":"Open menu");});
+
+  function route(scroll){
+    var v=(location.hash||"").slice(1); if(VIEWS.indexOf(v)<0) v="home";
+    root.setAttribute("data-view",v);
+    document.querySelectorAll("[data-nav]").forEach(function(a){ if(a.getAttribute("href")==="#"+v) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+    closeMenu();
+    if(scroll) window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",function(){route(true);});
+  route(false);
+
+  document.addEventListener("click",function(e){
+    var go=e.target.closest("[data-go]");
+    if(go){ var t=document.getElementById(go.getAttribute("data-go")); if(t){ e.preventDefault(); closeMenu(); t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"}); } }
+    var sl=e.target.closest("[data-seg-link]"); if(sl) selectSeg(sl.getAttribute("data-seg-link"));
+  });
+
+  /* countdown and pre-launch checkout */
+  var LAUNCH=Date.UTC(2026,11,13,17,0,0); /* 14 Dec 2026 00:00 WIB */
+  var left=LAUNCH-Date.now();
+  var cd=document.querySelector("[data-countdown]");
+  if(cd){ var d=Math.ceil(left/864e5); cd.textContent = d>1 ? "· "+d+" days to go" : d===1 ? "· 1 day to go" : "· now open"; }
+  if(left>0){
+    document.querySelectorAll("a[data-lynk]").forEach(function(a){
+      a.removeAttribute("href"); a.removeAttribute("target"); a.setAttribute("aria-disabled","true"); a.classList.add("is-soon");
+      a.querySelector(".lbl").textContent="Checkout opens 14 Dec";
+    });
+  }
+
+  /* pricing segments and goal picks */
+  function selectSeg(seg){
+    document.querySelectorAll("[data-seg]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-seg")===seg));});
+    document.querySelectorAll("[data-group]").forEach(function(g){g.hidden=g.getAttribute("data-group")!==seg;});
+  }
+  document.querySelectorAll("[data-seg]").forEach(function(b){b.addEventListener("click",function(){selectSeg(b.getAttribute("data-seg"));});});
+  document.querySelectorAll("[data-pick]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var group=b.closest("[data-group]");
+      var on=b.getAttribute("aria-pressed")!=="true";
+      group.querySelectorAll("[data-pick]").forEach(function(x){x.setAttribute("aria-pressed","false");});
+      group.querySelectorAll(".plan").forEach(function(p){p.classList.remove("is-pick");});
+      if(on){
+        b.setAttribute("aria-pressed","true");
+        var plan=document.getElementById("plan-"+b.getAttribute("data-pick"));
+        if(plan){ plan.classList.add("is-pick"); if(window.innerWidth<900) plan.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"}); }
+      }
+    });
+  });
+
+  /* contents lists for the legal pages */
+  document.querySelectorAll("[data-toc]").forEach(function(ol){
+    var doc=document.getElementById(ol.getAttribute("data-toc")); if(!doc) return;
+    doc.querySelectorAll("section > h2").forEach(function(h,i){
+      var id=ol.getAttribute("data-toc")+"-s"+(i+1); h.id=id;
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.type="button"; b.textContent=h.textContent.replace(/^(Pasal \d+|\d+)/,"$1 · ");
+      b.addEventListener("click",function(){h.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});});
+      li.appendChild(b); ol.appendChild(li);
+    });
+  });
+
+  /* copy */
+  var toast=document.getElementById("toast"), tt;
+  function flash(msg){toast.textContent=msg;toast.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove("on");},1800);}
+  document.querySelectorAll("[data-copy]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var text=b.getAttribute("data-copy");
+      function fallback(){var el=document.getElementById(b.getAttribute("data-copy-target")); if(el){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);} flash("Number selected. Copy it from here.");}
+      try{ navigator.clipboard.writeText(text).then(function(){flash("Number copied");},fallback); }catch(err){ fallback(); }
+    });
+  });
+
+  if(reduce){ var op=document.getElementById("order-path"); if(op&&op.pauseAnimations) op.pauseAnimations(); }
+})();
+</script>
